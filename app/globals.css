@@ -1,26 +1,443 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@custom-variant dark (&:is(.dark *));
+
+/* ---------------------------------------------------------------
+   Wedigiting: colour chapters
+   Flat fields of paper, ember and charcoal; one typeface.
+---------------------------------------------------------------- */
+@theme {
+  --color-char: #0e0d0c;
+  --color-char-2: #1c1a18;
+  --color-char-3: #2a2724;
+  --color-paper: #efeeea;
+  --color-paper-2: #e2e0da;
+  --color-ember: #ff5a1f;
+  --color-ember-2: #ff7a45;
+  --color-ember-3: #e8480f;
+  --color-ember-ink: #c2380a;
+  --color-stone: #a7a198;
+
+  /* Aliases kept for the form primitives */
+  --color-ink-950: #0e0d0c;
+  --color-ink-900: #1c1a18;
+  --color-bone: #efeeea;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --text-small: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
+  --text-small--line-height: 1.45;
+  --text-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --text-body--line-height: 1.55;
+  --text-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+  --text-lead--line-height: 1.25;
+  --text-head: clamp(2rem, 1.3rem + 3.2vw, 4rem);
+  --text-head--line-height: 0.98;
+  --text-display: clamp(2.2rem, 9vw, 8.5rem);
+  --text-display--line-height: 0.92;
 }
 
 @theme inline {
+  --font-sans: var(--font-brico);
+  --font-heading: var(--font-brico);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  color-scheme: dark;
+  --background: #0e0d0c;
+  --foreground: #efeeea;
+  --card: #1c1a18;
+  --card-foreground: #efeeea;
+  --popover: #1c1a18;
+  --popover-foreground: #efeeea;
+  --primary: #ff5a1f;
+  --primary-foreground: #0e0d0c;
+  --secondary: #1c1a18;
+  --secondary-foreground: #efeeea;
+  --muted: #1c1a18;
+  --muted-foreground: #a7a198;
+  --accent: #2a2724;
+  --accent-foreground: #efeeea;
+  --destructive: #ff9a8a;
+  --border: #2a2724;
+  --input: #2a2724;
+  --ring: #ff5a1f;
+  --radius: 0;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    -webkit-text-size-adjust: 100%;
+    font-optical-sizing: auto;
+    scrollbar-color: var(--color-char-3) var(--color-char);
+  }
+  body {
+    @apply bg-background text-body text-foreground antialiased;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-ember);
+    color: var(--color-char);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ember);
+    outline-offset: 3px;
+  }
+  /* On ember fields the focus ring switches to charcoal */
+  .field-ember :focus-visible,
+  .on-ember :focus-visible {
+    outline-color: var(--color-char);
+  }
+  input,
+  textarea,
+  select {
+    caret-color: var(--color-ember);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Display voice: one face, set tight */
+@utility display {
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 0.92;
+  font-variation-settings: "wdth" 88;
+}
+
+@utility head {
+  font-size: var(--text-head);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+  font-variation-settings: "wdth" 90;
+}
+
+@utility container-site {
+  width: 100%;
+  max-width: 88rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2.5rem;
+  }
+  @media (width >= 80rem) {
+    padding-inline: 3.5rem;
+  }
+}
+
+/* Chapters: full-bleed flat fields */
+@utility field-char {
+  background-color: var(--color-char);
+  color: var(--color-paper);
+}
+@utility field-char-2 {
+  background-color: var(--color-char-2);
+  color: var(--color-paper);
+}
+@utility field-paper {
+  background-color: var(--color-paper);
+  color: var(--color-char);
+}
+@utility field-ember {
+  background-color: var(--color-ember);
+  color: var(--color-char);
+}
+
+@utility chapter {
+  padding-block: 7rem;
+  @media (width >= 64rem) {
+    padding-block: 10rem;
+  }
+}
+
+/* Text links: underline at rest, rises to a thick bar on hover */
+@utility link-line {
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+  transition: text-decoration-thickness 0.3s var(--ease), text-underline-offset 0.3s var(--ease);
+  &:hover {
+    text-decoration-thickness: 0.18em;
+    text-underline-offset: 0.08em;
+  }
+}
+
+/* Section entrances: hidden only when script is running. RevealObserver
+   (components/motion/reveal.tsx) plays them in, staggered by --d. */
+.js [data-reveal] {
+  opacity: 0;
+  translate: 0 24px;
+}
+/* Pictures: the frame stays observable; what is inside it rises into view.
+   (IntersectionObserver treats a fully clipped target as not intersecting.) */
+.js [data-reveal="picture"] {
+  opacity: 1;
+  translate: 0 0;
+}
+.js [data-reveal="picture"] > * {
+  clip-path: inset(100% 0 0 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal],
+  .js [data-reveal="picture"] > * {
+    opacity: 1;
+    translate: 0 0;
+    clip-path: none;
+    transition: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Home hero
+---------------------------------------------------------------- */
+
+/* Headline: Archivo, condensed caps, set tight but never touching */
+.hero-type {
+  font-family: var(--font-archivo), var(--font-brico), sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  font-variation-settings: "wdth" 78;
+  font-kerning: normal;
+}
+
+/* Hairline column guides, very faint, for a studio-grid feel */
+.hero-guides {
+  background-image: linear-gradient(to right, rgb(239 238 234 / 0.045) 1px, transparent 1px);
+  background-size: calc(100% / 6) 100%;
+  mask-image: linear-gradient(to bottom, transparent, #000 20%, #000 70%, transparent);
+}
+
+/* The sculpture: slow float with a gentle sway (transform only) */
+.hero-float {
+  animation: hero-float 11s ease-in-out infinite;
+  will-change: transform;
+}
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translate3d(0, -1.5%, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(0, 1.5%, 0) rotate(2.5deg);
+  }
+}
+
+/* Orbit ring around the sculpture */
+.hero-orbit {
+  animation: hero-orbit 80s linear infinite;
+  will-change: transform;
+}
+@keyframes hero-orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Slow breathing ember light */
+.hero-glow {
+  animation: hero-glow 9s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+@keyframes hero-glow {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+/* Film grain: one tiny SVG noise tile */
+.grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Scroll cue: a short ember bar travelling down a hairline */
+.scroll-cue {
+  animation: scroll-cue 2.2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+@keyframes scroll-cue {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(200%);
+  }
+}
+
+/* ---------------------------------------------------------------
+   Service tapes (About banner)
+---------------------------------------------------------------- */
+.marquee {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  animation: marquee var(--marquee-dur, 50s) linear infinite;
+  will-change: transform;
+}
+.marquee[data-dir="right"] {
+  animation-direction: reverse;
+}
+.tapes:hover .marquee {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(239 238 234 / 0.45);
+}
+
+/* Service orbit (About banner): rings turn, icons counter-turn to stay upright */
+.orbit-spin {
+  animation: orbit-spin var(--dur, 60s) linear infinite;
+}
+@keyframes orbit-spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
+/* Studio desk (Services banner): pieces drift, caret blinks, button breathes */
+.desk-drift {
+  animation: desk-drift 9s ease-in-out infinite;
+}
+@keyframes desk-drift {
+  0%,
+  100% {
+    translate: 0 -4px;
+  }
+  50% {
+    translate: 0 5px;
+  }
+}
+.desk-caret {
+  animation: desk-caret 1s steps(1) infinite;
+}
+@keyframes desk-caret {
+  50% {
+    opacity: 0;
+  }
+}
+.desk-cta {
+  box-shadow: 0 0 0 0 rgb(255 90 31 / 0.5);
+  animation: desk-cta 2.4s ease-out infinite;
+}
+@keyframes desk-cta {
+  0% {
+    box-shadow: 0 0 0 0 rgb(255 90 31 / 0.5);
+  }
+  100% {
+    box-shadow: 0 0 0 12px rgb(255 90 31 / 0);
+  }
+}
+
+/* Conversation scene (Contact banner): sonar rings around the Chennai pin */
+.contact-sonar {
+  scale: 0.15;
+  opacity: 0;
+  animation: contact-sonar 3.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+@keyframes contact-sonar {
+  0% {
+    scale: 0.15;
+    opacity: 0.9;
+  }
+  100% {
+    scale: 1;
+    opacity: 0;
+  }
+}
+
+/* Gallery wall (Work banner): columns of concepts drifting up and down */
+.work-col {
+  animation: work-col var(--dur, 45s) linear infinite;
+  will-change: transform;
+}
+.work-col[data-dir="down"] {
+  animation-direction: reverse;
+}
+@keyframes work-col {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-col {
+    animation: none;
+  }
+  .contact-sonar {
+    animation: none;
+    scale: 0.5;
+    opacity: 0.35;
+  }
+  .desk-drift,
+  .desk-caret,
+  .desk-cta,
+  .orbit-spin,
+  .marquee,
+  .hero-float,
+  .hero-orbit,
+  .hero-glow,
+  .scroll-cue {
+    animation: none;
+  }
 }

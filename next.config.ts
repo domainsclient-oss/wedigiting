@@ -6,6 +6,10 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  images: {
+    // Every quality an <Image> asks for must be listed (required since Next.js 16).
+    qualities: [75, 82, 84, 85],
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {

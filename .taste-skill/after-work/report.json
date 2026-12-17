@@ -1,0 +1,2109 @@
+{
+ "url": "http://localhost:3100/work",
+ "at": "2026-12-11T09:09:15.037Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.97,
+    0.44,
+    0.41,
+    0.46,
+    0.46,
+    0.4,
+    0.78,
+    0.98,
+    1
+   ],
+   "motion": {
+    "elements": 36,
+    "css": 0,
+    "transitions": 36,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7540,
+     "screens": 8.4,
+     "words": 280,
+     "img": 7,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 7,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-tangerine-sculpt.jpg&w",
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=82",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-mobile.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-seo.jpg&w=640&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Ideas, made visible.",
+     "words": 3,
+     "chars": 20,
+     "lines": 2,
+     "size": 129.6,
+     "vw": 9,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 160,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Ideas, made visible.",
+     "words": 3,
+     "lines": 2,
+     "size": 129.6,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Ideas, made visible.",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 160,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Six concepts",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1266,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A warm, modular identity system",
+      "words": 5,
+      "chars": 31,
+      "lines": 2,
+      "size": 44.6,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1680,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Commerce experience & dashboard",
+      "words": 4,
+      "chars": 31,
+      "lines": 2,
+      "size": 44.6,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 2470,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Social-first launch campaign",
+      "words": 3,
+      "chars": 28,
+      "lines": 2,
+      "size": 44.6,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 3107,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Brand film in light and shadow",
+      "words": 6,
+      "chars": 30,
+      "lines": 1,
+      "size": 44.6,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 3941,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Editorial mobile app interface",
+      "words": 4,
+      "chars": 30,
+      "lines": 2,
+      "size": 44.6,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 4533,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Growth reporting, made readable",
+      "words": 4,
+      "chars": 31,
+      "lines": 2,
+      "size": 44.6,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 5323,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.98,
+      "top": 5881,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 6122,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 6310,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.98,
+      "top": 6445,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info@wedigiting.com",
+      "words": 1,
+      "chars": 19,
+      "lines": 1,
+      "size": 123.8,
+      "vw": 8.6,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.61,
+      "top": 7326,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      19,
+      20,
+      26,
+      45,
+      64,
+      124,
+      130
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 19,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 54,
+     "max": {
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "text": "Ideas,"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#e2e0da",
+       "top": 462,
+       "hsl": {
+        "h": 45,
+        "s": 0.12,
+        "l": 0.87
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 1106,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 6820,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#efeeea",
+       "share": 0.59
+      },
+      {
+       "color": "#0e0d0c",
+       "share": 0.31
+      },
+      {
+       "color": "#a7a198",
+       "share": 0.08
+      },
+      {
+       "color": "#0f0e0d",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ff5a1f",
+      "hsl": {
+       "h": 16,
+       "s": 1,
+       "l": 0.56
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 7,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.29
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7540,
+    "margins": {
+     "left": 72,
+     "right": 72
+    },
+    "sections": [
+     {
+      "sel": "section.field-paper.pt-32",
+      "tag": "section",
+      "top": 0,
+      "height": 1106,
+      "words": 37,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Ideas,",
+       "size": 130,
+       "tag": "h1"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 815,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 1106,
+      "height": 4615,
+      "words": 193,
+      "media": 6,
+      "middle": 40,
+      "heading": {
+       "text": "Six concepts",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 85,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 5721,
+      "height": 1100,
+      "words": 10,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 130,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 760,
+      "textLeft": 72,
+      "textRight": 760,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 6820,
+      "height": 720,
+      "words": 39,
+      "media": 0,
+      "middle": 180,
+      "heading": {
+       "text": "info",
+       "size": 124,
+       "tag": "span"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 5564,
+      "height": 348
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Ideas, made visible.",
+      "size": 130,
+      "top": 160,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 72,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.18,
+    "voidBox": {
+     "x": 660,
+     "y": 120,
+     "w": 780,
+     "h": 300
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.97,
+    0.45,
+    0.75,
+    0.68,
+    0.73,
+    0.73,
+    0.73,
+    0.97,
+    1
+   ],
+   "motion": {
+    "elements": 36,
+    "css": 0,
+    "transitions": 36,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 8500,
+     "screens": 8.3,
+     "words": 275,
+     "img": 7,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 7,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-tangerine-sculpt.jpg&w",
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=82",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-mobile.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-seo.jpg&w=828&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Ideas, made visible.",
+     "words": 3,
+     "chars": 20,
+     "lines": 2,
+     "size": 69.1,
+     "vw": 9,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 160,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Ideas, made visible.",
+     "words": 3,
+     "lines": 2,
+     "size": 69.1,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Ideas, made visible.",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 160,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Six concepts",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1171,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A warm, modular identity system",
+      "words": 5,
+      "chars": 31,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1770,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Commerce experience & dashboard",
+      "words": 4,
+      "chars": 31,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2933,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Social-first launch campaign",
+      "words": 3,
+      "chars": 28,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3694,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Brand film in light and shadow",
+      "words": 6,
+      "chars": 30,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4857,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Editorial mobile app interface",
+      "words": 4,
+      "chars": 30,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5618,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Growth reporting, made readable",
+      "words": 4,
+      "chars": 31,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6781,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 7180,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 7308,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 7408,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 7480,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info@wedigiting.com",
+      "words": 1,
+      "chars": 19,
+      "lines": 1,
+      "size": 66,
+      "vw": 8.6,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.65,
+      "top": 8320,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      18,
+      20,
+      23,
+      32,
+      45,
+      66,
+      69
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 17.9,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 57,
+     "max": {
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "text": "Ideas,"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.03,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#e2e0da",
+       "top": 549,
+       "hsl": {
+        "h": 45,
+        "s": 0.12,
+        "l": 0.87
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 1059,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#1c1a18",
+       "top": 1279,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 7681,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#efeeea",
+       "share": 0.6
+      },
+      {
+       "color": "#0e0d0c",
+       "share": 0.32
+      },
+      {
+       "color": "#a7a198",
+       "share": 0.08
+      },
+      {
+       "color": "#0f0e0d",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ff5a1f",
+      "hsl": {
+       "h": 16,
+       "s": 1,
+       "l": 0.56
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 7,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.38
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 8500,
+    "margins": {
+     "left": 40,
+     "right": 40
+    },
+    "sections": [
+     {
+      "sel": "section.field-paper.pt-32",
+      "tag": "section",
+      "top": 0,
+      "height": 1059,
+      "words": 37,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Ideas,",
+       "size": 69,
+       "tag": "h1"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 1059,
+      "height": 6009,
+      "words": 193,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Six concepts",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 219,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 7068,
+      "height": 613,
+      "words": 12,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 69,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 383,
+      "textLeft": 40,
+      "textRight": 383,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 7681,
+      "height": 819,
+      "words": 39,
+      "media": 0,
+      "middle": 43,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 7916,
+      "height": 360
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Ideas, made visible.",
+      "size": 69,
+      "top": 160,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.99,
+    0.55,
+    0.65,
+    0.72,
+    0.6,
+    0.69,
+    0.98,
+    1
+   ],
+   "motion": {
+    "elements": 36,
+    "css": 0,
+    "transitions": 36,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 6182,
+     "screens": 7.3,
+     "words": 276,
+     "img": 7,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 7,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-tangerine-sculpt.jpg&w",
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=64",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-mobile.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-seo.jpg&w=640&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Ideas, made visible.",
+     "words": 3,
+     "chars": 20,
+     "lines": 2,
+     "size": 35.2,
+     "vw": 9,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 128,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Ideas, made visible.",
+     "words": 3,
+     "lines": 2,
+     "size": 35.2,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Ideas, made visible.",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 128,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Six concepts",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 930,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "A warm, modular identity system",
+      "words": 5,
+      "chars": 31,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1292,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Commerce experience & dashboard",
+      "words": 4,
+      "chars": 31,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2085,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Social-first launch campaign",
+      "words": 3,
+      "chars": 28,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2675,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Brand film in light and shadow",
+      "words": 6,
+      "chars": 30,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3469,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Editorial mobile app interface",
+      "words": 4,
+      "chars": 30,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4058,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Growth reporting, made readable",
+      "words": 4,
+      "chars": 31,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4826,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 5252,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 5317,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 5368,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 5405,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info @wedigiting.com",
+      "words": 2,
+      "chars": 20,
+      "lines": 2,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.59,
+      "top": 5964,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      17,
+      20,
+      32,
+      33,
+      35
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "text": "Ideas,"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 818,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#1c1a18",
+       "top": 1616,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 5507,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#efeeea",
+       "share": 0.6
+      },
+      {
+       "color": "#0e0d0c",
+       "share": 0.32
+      },
+      {
+       "color": "#a7a198",
+       "share": 0.08
+      },
+      {
+       "color": "#0f0e0d",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ff5a1f",
+      "hsl": {
+       "h": 16,
+       "s": 1,
+       "l": 0.56
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 7,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.23
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 6182,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.field-paper.pt-32",
+      "tag": "section",
+      "top": 0,
+      "height": 818,
+      "words": 37,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Ideas,",
+       "size": 35,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 88,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 818,
+      "height": 4322,
+      "words": 193,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Six concepts",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 5140,
+      "height": 367,
+      "words": 12,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 181,
+      "textLeft": 20,
+      "textRight": 181,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 5507,
+      "height": 675,
+      "words": 39,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "info",
+       "size": 35,
+       "tag": "span"
+      },
+      "left": 20,
+      "right": 57,
+      "textLeft": 20,
+      "textRight": 57,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Ideas, made visible.",
+      "size": 35,
+      "top": 128,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "lopsided",
+   "width": 768,
+   "message": "A section keeps its content on one side and leaves 383px of the width empty: \"Talk to us\".",
+   "fix": "Fill the other side with what the section has (its picture, a second column, the figure), or defend the void in one sentence."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-work\\desktop-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-work\\desktop-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-work\\desktop-page-02.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-work\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-work\\tablet-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-work\\tablet-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-work\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-work\\mobile-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-work\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

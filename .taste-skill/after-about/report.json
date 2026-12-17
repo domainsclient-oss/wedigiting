@@ -1,0 +1,2731 @@
+{
+ "url": "http://localhost:3100/about",
+ "at": "2026-12-11T09:07:24.854Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.97,
+    0.98,
+    0.43,
+    0.98,
+    0.97,
+    0.28,
+    0.6,
+    0.98,
+    1
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 0,
+    "transitions": 38,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7829,
+     "screens": 8.7,
+     "words": 470,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-amber-curves.jpg&w=108",
+      "image?url=%2Fimages%2Fsvc-analytics.jpg&w=640&q=",
+      "image?url=%2Fimages%2Fsvc-graphic.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fart-silk-waves.jpg&w=640&q"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Branding. Advertising. Ideas.",
+     "words": 3,
+     "chars": 29,
+     "lines": 2,
+     "size": 129.6,
+     "vw": 9,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 160,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Branding. Advertising. Ideas.",
+     "words": 3,
+     "lines": 2,
+     "size": 129.6,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Branding. Advertising. Ideas.",
+      "words": 3,
+      "chars": 29,
+      "lines": 2,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 160,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Our story",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1266,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Why we exist",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1991,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Strategy, creative and code",
+      "words": 4,
+      "chars": 27,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 2632,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Marketing",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 3193,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Creative",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.29,
+      "top": 3193,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Technology",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 3193,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "How we work with you",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3754,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Listen first",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 3897,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Keep it collaborative",
+      "words": 3,
+      "chars": 21,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 4079,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Craft the details",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 4263,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Measure and refine",
+      "words": 3,
+      "chars": 18,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 4413,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Creative minds, business instincts.",
+      "words": 4,
+      "chars": 35,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 4861,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.98,
+      "top": 6169,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 6410,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 6598,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.98,
+      "top": 6733,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info@wedigiting.com",
+      "words": 1,
+      "chars": 19,
+      "lines": 1,
+      "size": 123.8,
+      "vw": 8.6,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.61,
+      "top": 7615,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 18,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      19,
+      20,
+      26,
+      64,
+      124,
+      130
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 19,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 62,
+     "max": {
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "text": "Branding."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#e2e0da",
+       "top": 462,
+       "hsl": {
+        "h": 45,
+        "s": 0.12,
+        "l": 0.87
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 1106,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 1831,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0e0d0c",
+       "share": 0.63
+      },
+      {
+       "color": "#efeeea",
+       "share": 0.31
+      },
+      {
+       "color": "#ff5a1f",
+       "share": 0.03
+      },
+      {
+       "color": "#0f0e0d",
+       "share": 0.01
+      },
+      {
+       "color": "#c2380a",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ff5a1f",
+      "hsl": {
+       "h": 16,
+       "s": 1,
+       "l": 0.56
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.29
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7829,
+    "margins": {
+     "left": 72,
+     "right": 72
+    },
+    "sections": [
+     {
+      "sel": "section.field-paper.pt-32",
+      "tag": "section",
+      "top": 0,
+      "height": 1106,
+      "words": 24,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Branding.",
+       "size": 130,
+       "tag": "h1"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 595,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 1106,
+      "height": 724,
+      "words": 111,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Our story",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 80,
+      "textLeft": 72,
+      "textRight": 80,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 1831,
+      "height": 641,
+      "words": 46,
+      "media": 0,
+      "middle": 228,
+      "heading": {
+       "text": "Why we exist",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 247,
+      "textLeft": 72,
+      "textRight": 247,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.chapter",
+      "tag": "section",
+      "top": 2472,
+      "height": 1122,
+      "words": 51,
+      "media": 3,
+      "middle": 30,
+      "heading": {
+       "text": "Strategy, creative and code",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 119,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 3594,
+      "height": 1107,
+      "words": 90,
+      "media": 0,
+      "middle": 128,
+      "heading": {
+       "text": "How we work with you",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 75,
+      "textLeft": 72,
+      "textRight": 75,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 4701,
+      "height": 1308,
+      "words": 116,
+      "media": 1,
+      "middle": 151,
+      "heading": {
+       "text": "Creative minds, business instincts.",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 109,
+      "textLeft": 740,
+      "textRight": 109,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": true
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 6009,
+      "height": 1100,
+      "words": 10,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 130,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 760,
+      "textLeft": 72,
+      "textRight": 760,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 7109,
+      "height": 720,
+      "words": 39,
+      "media": 0,
+      "middle": 180,
+      "heading": {
+       "text": "info",
+       "size": 124,
+       "tag": "span"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 1672,
+      "height": 308
+     },
+     {
+      "top": 2312,
+      "height": 308
+     },
+     {
+      "top": 3436,
+      "height": 308
+     },
+     {
+      "top": 4548,
+      "height": 304
+     },
+     {
+      "top": 5852,
+      "height": 348
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Branding. Advertising. Ideas.",
+      "size": 130,
+      "top": 160,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 72,
+      "n": 13
+     },
+     {
+      "x": 740,
+      "n": 5
+     },
+     {
+      "x": 404,
+      "n": 1
+     },
+     {
+      "x": 515,
+      "n": 1
+     },
+     {
+      "x": 842,
+      "n": 1
+     },
+     {
+      "x": 957,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 22,
+    "bodySize": 26,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 0,
+     "y": 420,
+     "w": 480,
+     "h": 360
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.97,
+    0.72,
+    0.86,
+    0.96,
+    0.03,
+    0.26,
+    0.96,
+    1
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 0,
+    "transitions": 38,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 7513,
+     "screens": 7.3,
+     "words": 465,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-amber-curves.jpg&w=828",
+      "image?url=%2Fimages%2Fsvc-analytics.jpg&w=256&q=",
+      "image?url=%2Fimages%2Fsvc-graphic.jpg&w=256&q=75",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=256&q=75",
+      "image?url=%2Fimages%2Fart-silk-waves.jpg&w=828&q"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Branding. Advertising. Ideas.",
+     "words": 3,
+     "chars": 29,
+     "lines": 2,
+     "size": 69.1,
+     "vw": 9,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 160,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Branding. Advertising. Ideas.",
+     "words": 3,
+     "lines": 2,
+     "size": 69.1,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Branding. Advertising. Ideas.",
+      "words": 3,
+      "chars": 29,
+      "lines": 2,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 160,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Our story",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1083,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Why we exist",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1856,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Strategy, creative and code",
+      "words": 4,
+      "chars": 27,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2369,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Marketing",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 2772,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Creative",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.27,
+      "top": 2772,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Technology",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.27,
+      "top": 2772,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "How we work with you",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3318,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Listen first",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3419,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Keep it collaborative",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3602,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Craft the details",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3757,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Measure and refine",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3912,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Creative minds, business instincts.",
+      "words": 4,
+      "chars": 35,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5167,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 6193,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 6321,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 6422,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 6494,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info@wedigiting.com",
+      "words": 1,
+      "chars": 19,
+      "lines": 1,
+      "size": 66,
+      "vw": 8.6,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.65,
+      "top": 7334,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 18,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      18,
+      20,
+      23,
+      45,
+      66,
+      69
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 23,
+      "leading": 1.25,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 60,
+     "max": {
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "text": "Branding."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#e2e0da",
+       "top": 461,
+       "hsl": {
+        "h": 45,
+        "s": 0.12,
+        "l": 0.87
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 971,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 1744,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0e0d0c",
+       "share": 0.64
+      },
+      {
+       "color": "#efeeea",
+       "share": 0.31
+      },
+      {
+       "color": "#ff5a1f",
+       "share": 0.03
+      },
+      {
+       "color": "#c2380a",
+       "share": 0.01
+      },
+      {
+       "color": "#0f0e0d",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#ff5a1f",
+      "hsl": {
+       "h": 16,
+       "s": 1,
+       "l": 0.56
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.38
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 7513,
+    "margins": {
+     "left": 40,
+     "right": 40
+    },
+    "sections": [
+     {
+      "sel": "section.field-paper.pt-32",
+      "tag": "section",
+      "top": 0,
+      "height": 971,
+      "words": 24,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Branding.",
+       "size": 69,
+       "tag": "h1"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 194,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 971,
+      "height": 773,
+      "words": 111,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Our story",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 45,
+      "textLeft": 40,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 1744,
+      "height": 513,
+      "words": 46,
+      "media": 0,
+      "middle": 44,
+      "heading": {
+       "text": "Why we exist",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 45,
+      "textLeft": 40,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.chapter",
+      "tag": "section",
+      "top": 2257,
+      "height": 950,
+      "words": 51,
+      "media": 3,
+      "middle": 9,
+      "heading": {
+       "text": "Strategy, creative and code",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 3206,
+      "height": 932,
+      "words": 90,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "How we work with you",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 44,
+      "textLeft": 40,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 4139,
+      "height": 1942,
+      "words": 116,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 101,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 6081,
+      "height": 613,
+      "words": 12,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 69,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 383,
+      "textLeft": 40,
+      "textRight": 383,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 6694,
+      "height": 819,
+      "words": 39,
+      "media": 0,
+      "middle": 43,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 6928,
+      "height": 360
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Branding. Advertising. Ideas.",
+      "size": 69,
+      "top": 160,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 18
+     },
+     {
+      "x": 404,
+      "n": 2
+     },
+     {
+      "x": 280,
+      "n": 1
+     },
+     {
+      "x": 520,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 22,
+    "bodySize": 23,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.99,
+    0.86,
+    0.61,
+    0.99,
+    0.99,
+    0.99,
+    0.16,
+    0.48,
+    0.99,
+    1
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 0,
+    "transitions": 38,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 7857,
+     "screens": 9.3,
+     "words": 466,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-amber-curves.jpg&w=640",
+      "image?url=%2Fimages%2Fsvc-analytics.jpg&w=640&q=",
+      "image?url=%2Fimages%2Fsvc-graphic.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fart-silk-waves.jpg&w=640&q"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Branding. Advertising. Ideas.",
+     "words": 3,
+     "chars": 29,
+     "lines": 2,
+     "size": 35.2,
+     "vw": 9,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 128,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Branding. Advertising. Ideas.",
+     "words": 3,
+     "lines": 2,
+     "size": 35.2,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Branding. Advertising. Ideas.",
+      "words": 3,
+      "chars": 29,
+      "lines": 2,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 128,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Our story",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 793,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Why we exist",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1691,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Strategy, creative and code",
+      "words": 4,
+      "chars": 27,
+      "lines": 2,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2346,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Marketing",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2899,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Creative",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3424,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Technology",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3915,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "How we work with you",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4321,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Listen first",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4410,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Keep it collaborative",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4597,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Craft the details",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4784,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Measure and refine",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4945,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Creative minds, business instincts.",
+      "words": 4,
+      "chars": 35,
+      "lines": 2,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5784,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 6926,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 6992,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 7043,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 7080,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info @wedigiting.com",
+      "words": 2,
+      "chars": 20,
+      "lines": 2,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.59,
+      "top": 7639,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 18,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      17,
+      20,
+      33,
+      35
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 20.3,
+      "leading": 1.25,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 34,
+     "max": {
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "text": "Branding."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 681,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 1579,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0e0d0c",
+       "share": 0.64
+      },
+      {
+       "color": "#efeeea",
+       "share": 0.31
+      },
+      {
+       "color": "#ff5a1f",
+       "share": 0.03
+      },
+      {
+       "color": "#c2380a",
+       "share": 0.01
+      },
+      {
+       "color": "#0f0e0d",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#ff5a1f",
+      "hsl": {
+       "h": 16,
+       "s": 1,
+       "l": 0.56
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.23
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 7857,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.field-paper.pt-32",
+      "tag": "section",
+      "top": 0,
+      "height": 681,
+      "words": 24,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Branding.",
+       "size": 35,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 681,
+      "height": 898,
+      "words": 111,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Our story",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 21,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 1579,
+      "height": 655,
+      "words": 46,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Why we exist",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 23,
+      "textLeft": 20,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.chapter",
+      "tag": "section",
+      "top": 2234,
+      "height": 1975,
+      "words": 51,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "Strategy, creative and code",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 4209,
+      "height": 969,
+      "words": 90,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "How we work with you",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 28,
+      "textLeft": 20,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 5179,
+      "height": 1636,
+      "words": 116,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Creative minds, business instincts.",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 6814,
+      "height": 367,
+      "words": 12,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 181,
+      "textLeft": 20,
+      "textRight": 181,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 7182,
+      "height": 675,
+      "words": 39,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "info",
+       "size": 35,
+       "tag": "span"
+      },
+      "left": 20,
+      "right": 57,
+      "textLeft": 20,
+      "textRight": 57,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Branding. Advertising. Ideas.",
+      "size": 35,
+      "top": 128,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 22
+     }
+    ],
+    "leftBlocks": 22,
+    "bodySize": 20,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "lopsided",
+   "width": 768,
+   "message": "A section keeps its content on one side and leaves 383px of the width empty: \"Talk to us\".",
+   "fix": "Fill the other side with what the section has (its picture, a second column, the figure), or defend the void in one sentence."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-about\\desktop-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-about\\desktop-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-about\\desktop-page-02.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-about\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-about\\tablet-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-about\\tablet-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-about\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-about\\mobile-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-about\\mobile-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-about\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

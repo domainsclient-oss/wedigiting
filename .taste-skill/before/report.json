@@ -1,0 +1,5346 @@
+{
+ "url": "http://localhost:3100/",
+ "at": "2026-12-11T07:51:22.619Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.59,
+    0.46,
+    0.11,
+    0.23,
+    1,
+    1,
+    1,
+    0.52,
+    0.82,
+    0.78,
+    0.39,
+    0.44
+   ],
+   "motion": {
+    "elements": 52,
+    "css": 28,
+    "transitions": 1,
+    "scripted": 23,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 11304,
+     "screens": 12.6,
+     "words": 927,
+     "img": 8,
+     "video": 0,
+     "canvas": 0,
+     "svg": 44,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 8,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-crimson-folds.jpg&w=64",
+      "image?url=%2Fimages%2Fart-tangerine-sculpt.jpg&w",
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=82",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fart-ember-strands.jpg&w=64",
+      "image?url=%2Fimages%2Fart-silk-waves.jpg&w=1920&"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "✳"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+     "words": 7,
+     "chars": 43,
+     "lines": 6,
+     "size": 132.5,
+     "vw": 9.2,
+     "font": "Archivo",
+     "weight": 800,
+     "tracking": -0.035,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.67,
+     "top": 217,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+     "words": 7,
+     "lines": 6,
+     "size": 132.5,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+      "words": 7,
+      "chars": 43,
+      "lines": 6,
+      "size": 132.5,
+      "vw": 9.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.67,
+      "top": 217,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "SEO ✳",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SOCIAL MEDIA ✳",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTENT ✳",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "BRANDING ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.23,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "VIDEO ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "GRAPHIC DESIGN ✳",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "WEBSITES ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.23,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "MOBILE APPS ✳",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "E-COMMERCE ✳",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ANALYTICS ✳",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.24,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "EMAIL ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SEO ✳",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.13,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SOCIAL MEDIA ✳",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTENT ✳",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.22,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "BRANDING ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "VIDEO ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "GRAPHIC DESIGN ✳",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.33,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "WEBSITES ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "MOBILE APPS ✳",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.27,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "E-COMMERCE ✳",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ANALYTICS ✳",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.24,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "EMAIL ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 1317,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ELEVEN DISCIPLINES. One GROWTH TEAM.",
+      "words": 5,
+      "chars": 36,
+      "lines": 3,
+      "size": 86.4,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.67,
+      "top": 1523,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Search Engine Optimisation",
+      "words": 3,
+      "chars": 26,
+      "lines": 2,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 1978,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Social Media Marketing",
+      "words": 3,
+      "chars": 22,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2141,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Content Marketing",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2259,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Branding",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2377,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Video Production",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2495,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Graphic Design",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2613,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Website Development",
+      "words": 2,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2731,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Mobile App Development",
+      "words": 3,
+      "chars": 22,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2849,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "E-commerce Solutions",
+      "words": 2,
+      "chars": 20,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2967,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Analytics & Reporting",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 3085,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "Email Marketing",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 3203,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "IDEAS, MADE VISIBLE.",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 86.4,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.67,
+      "top": 3669,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "01",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.07,
+      "top": 4503,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "A warm, modular identity system",
+      "words": 5,
+      "chars": 31,
+      "lines": 1,
+      "size": 31.7,
+      "vw": 2.2,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 4661,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "02",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.07,
+      "top": 4757,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Commerce experience & dashboard",
+      "words": 4,
+      "chars": 31,
+      "lines": 2,
+      "size": 31.7,
+      "vw": 2.2,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 4916,
+      "tag": "h3",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 57,
+     "maxLines": 6,
+     "over2Lines": 4,
+     "statements": 34,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 25
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 0.78,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0.14,
+       "mono": false
+      },
+      {
+       "family": "Geist Mono",
+       "share": 0.07,
+       "mono": true
+      },
+      {
+       "family": "Instrument Serif",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      10,
+      12,
+      14,
+      15,
+      16,
+      18,
+      24,
+      30,
+      32,
+      33,
+      36,
+      37,
+      40,
+      49,
+      80,
+      86,
+      133,
+      176,
+      187
+     ],
+     "sizeCount": 19,
+     "notLoaded": [],
+     "body": {
+      "font": "Geist",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.4
+     },
+     "measureChars": 75,
+     "max": {
+      "size": 187.2,
+      "vw": 13,
+      "font": "Archivo",
+      "text": "Let's"
+     },
+     "monoShare": 0.07,
+     "monoProseShare": 0.07,
+     "monoFamilies": [
+      "Geist Mono"
+     ],
+     "monoSamples": [
+      "Digital marketing & creative studio — Ch",
+      "Scroll",
+      "What we do",
+      "01",
+      "01",
+      "02"
+     ],
+     "microLabels": 30,
+     "microLabelShare": 0.059,
+     "microSamples": [
+      "Digital marketing & creative studio — Ch",
+      "What we do",
+      "01",
+      "Selected work",
+      "02",
+      "Studio concept"
+     ],
+     "upperShare": 0.15,
+     "centerShare": 0,
+     "smallText": 14
+    },
+    "eyebrows": [
+     {
+      "text": "Branding",
+      "above": "A warm, modular identity system",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": true,
+      "size": 9.9,
+      "top": 4616
+     },
+     {
+      "text": "Website Development",
+      "above": "Commerce experience & dashboard",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": true,
+      "size": 9.9,
+      "top": 4871
+     },
+     {
+      "text": "Social Media",
+      "above": "Social-first launch campaign",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": true,
+      "size": 9.9,
+      "top": 5799
+     },
+     {
+      "text": "Video Production",
+      "above": "Brand film in light and shadow",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": true,
+      "size": 9.9,
+      "top": 5928
+     },
+     {
+      "text": "About Wedigiting",
+      "above": "We're a digital marketing and creative s",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 6501
+     },
+     {
+      "text": "01",
+      "above": "DISCOVER",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 9159
+     },
+     {
+      "text": "02",
+      "above": "STRATEGIZE",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 9159
+     },
+     {
+      "text": "03",
+      "above": "CREATE",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 9159
+     },
+     {
+      "text": "04",
+      "above": "GROW",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 9159
+     },
+     {
+      "text": "Have a project in mind?",
+      "above": "LET'S talk",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 9828
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 1523
+     },
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 2014
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 2155
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 2273
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 2391
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 2509
+     },
+     {
+      "text": "06",
+      "size": 11.5,
+      "top": 2627
+     },
+     {
+      "text": "07",
+      "size": 11.5,
+      "top": 2745
+     },
+     {
+      "text": "08",
+      "size": 11.5,
+      "top": 2863
+     },
+     {
+      "text": "09",
+      "size": 11.5,
+      "top": 2981
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 3669
+     },
+     {
+      "text": "01",
+      "size": 80,
+      "top": 4503
+     }
+    ],
+    "color": {
+     "bodyBg": "#0a0a09",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.05,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#10100f",
+       "top": 3525,
+       "hsl": {
+        "h": 60,
+        "s": 0.03,
+        "l": 0.06
+       }
+      },
+      {
+       "color": "#1b1a18",
+       "top": 4035,
+       "hsl": {
+        "h": 40,
+        "s": 0.06,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#0a0a09",
+       "top": 10384,
+       "hsl": {
+        "h": 60,
+        "s": 0.05,
+        "l": 0.04
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#a8a196",
+       "share": 0.67
+      },
+      {
+       "color": "#f3eee6",
+       "share": 0.21
+      },
+      {
+       "color": "#f3efe6",
+       "share": 0.05
+      },
+      {
+       "color": "#f2ede6",
+       "share": 0.03
+      },
+      {
+       "color": "#77716a",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ff5a1f",
+      "hsl": {
+       "h": 16,
+       "s": 1,
+       "l": 0.56
+      },
+      "fg": "#0a0a09"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's Talk"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.absolute.bottom-[8%] → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 6,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.7) 0%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, ",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101"
+     ],
+     "gradientText": 0,
+     "hairlines": 25,
+     "hairlineSamples": [
+      "div.relative.overflow-hidden 1440px",
+      "ul.mt-16.border-t 1296px",
+      "li.border-b.border-bone/10 1296px",
+      "li.border-b.border-bone/10 1296px",
+      "li.border-b.border-bone/10 1296px"
+     ],
+     "outlinedBoxes": 3,
+     "dashed": 0,
+     "blurred": 9,
+     "roundedBoxes": 2,
+     "boxRadius": 99,
+     "squareMedia": 1,
+     "roundedMedia": 7,
+     "mediaRadius": 5,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 7031
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.29
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "archivo",
+     "archivo fallback",
+     "geist",
+     "geist mono",
+     "instrument serif",
+     "instrument serif fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 11304,
+    "margins": {
+     "left": 72,
+     "right": 72
+    },
+    "sections": [
+     {
+      "sel": "section.relative.isolate",
+      "tag": "section",
+      "top": 0,
+      "height": 1292,
+      "words": 54,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "We turn",
+       "size": 132,
+       "tag": "h1"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 89,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.scroll-mt-20.py-24",
+      "tag": "section",
+      "top": 1379,
+      "height": 2146,
+      "words": 177,
+      "media": 0,
+      "middle": 40,
+      "heading": {
+       "text": "Eleven disciplines.",
+       "size": 86,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 124,
+      "textLeft": 72,
+      "textRight": 124,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.scroll-mt-20.bg-ink-900",
+      "tag": "section",
+      "top": 3525,
+      "height": 2832,
+      "words": 181,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "Ideas, made visible.",
+       "size": 86,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 84,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-24.md:py-36",
+      "tag": "section",
+      "top": 6357,
+      "height": 1090,
+      "words": 143,
+      "media": 1,
+      "middle": 154,
+      "heading": {
+       "text": "We're a digital marketing and creative studio that",
+       "size": 49,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 317,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.relative.overflow-hidden",
+      "tag": "section",
+      "top": 7447,
+      "height": 1310,
+      "words": 111,
+      "media": 0,
+      "middle": 30,
+      "heading": {
+       "text": "Creative minds.",
+       "size": 86,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 186,
+      "textLeft": 72,
+      "textRight": 186,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-24.md:py-36",
+      "tag": "section",
+      "top": 8757,
+      "height": 867,
+      "words": 120,
+      "media": 0,
+      "middle": 27,
+      "heading": {
+       "text": "Discover → Grow.",
+       "size": 86,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 78,
+      "textLeft": 72,
+      "textRight": 78,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.relative.isolate",
+      "tag": "section",
+      "top": 9624,
+      "height": 760,
+      "words": 28,
+      "media": 1,
+      "middle": 49,
+      "heading": {
+       "text": "Let's",
+       "size": 187,
+       "tag": "span"
+      },
+      "left": 72,
+      "right": 382,
+      "textLeft": 72,
+      "textRight": 496,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.relative.overflow-hidden",
+      "tag": "footer",
+      "top": 10384,
+      "height": 920,
+      "words": 68,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Explore",
+       "size": 12,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 94,
+      "textLeft": 72,
+      "textRight": 94,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 3368,
+      "height": 292
+     },
+     {
+      "top": 6196,
+      "height": 304
+     },
+     {
+      "top": 8564,
+      "height": 328
+     }
+    ],
+    "h1s": [
+     {
+      "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+      "size": 132,
+      "top": 217,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 72,
+      "n": 13
+     },
+     {
+      "x": 406,
+      "n": 10
+     },
+     {
+      "x": 121,
+      "n": 4
+     },
+     {
+      "x": 769,
+      "n": 4
+     },
+     {
+      "x": 625,
+      "n": 2
+     },
+     {
+      "x": 847,
+      "n": 2
+     },
+     {
+      "x": 515,
+      "n": 1
+     },
+     {
+      "x": 528,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 37,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.04,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 60,
+     "h": 780
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.62,
+    0.26,
+    0.27,
+    0.67,
+    1,
+    0.98,
+    1,
+    0.73,
+    0.62,
+    0.86,
+    0.87,
+    0.32
+   ],
+   "motion": {
+    "elements": 49,
+    "css": 26,
+    "transitions": 1,
+    "scripted": 22,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 14063,
+     "screens": 13.7,
+     "words": 921,
+     "img": 8,
+     "video": 0,
+     "canvas": 0,
+     "svg": 44,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 8,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-crimson-folds.jpg&w=64",
+      "image?url=%2Fimages%2Fart-tangerine-sculpt.jpg&w",
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=82",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fart-ember-strands.jpg&w=82",
+      "image?url=%2Fimages%2Fart-silk-waves.jpg&w=828&q"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "✳"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+     "words": 7,
+     "chars": 43,
+     "lines": 4,
+     "size": 70.7,
+     "vw": 9.2,
+     "font": "Archivo",
+     "weight": 800,
+     "tracking": -0.035,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 177,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+     "words": 7,
+     "lines": 4,
+     "size": 70.7,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+      "words": 7,
+      "chars": 43,
+      "lines": 4,
+      "size": 70.7,
+      "vw": 9.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 177,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "SEO ✳",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SOCIAL MEDIA ✳",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTENT ✳",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "BRANDING ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "VIDEO ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.23,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "GRAPHIC DESIGN ✳",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "WEBSITES ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.3,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "MOBILE APPS ✳",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "E-COMMERCE ✳",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ANALYTICS ✳",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.31,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "EMAIL ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SEO ✳",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.19,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SOCIAL MEDIA ✳",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.37,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTENT ✳",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "BRANDING ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.31,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "VIDEO ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "GRAPHIC DESIGN ✳",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.42,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "WEBSITES ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.3,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "MOBILE APPS ✳",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "E-COMMERCE ✳",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ANALYTICS ✳",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.31,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "EMAIL ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 1380,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ELEVEN DISCIPLINES. One GROWTH TEAM.",
+      "words": 5,
+      "chars": 36,
+      "lines": 2,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1634,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "IDEAS, MADE VISIBLE.",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3706,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "01",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 4412,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "02",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 5523,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "03",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 6608,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "04",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 7349,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "We're a digital marketing and creative studio that believes great ideas deserve great execution — and that both should lead to real business growth.",
+      "words": 24,
+      "chars": 148,
+      "lines": 3,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 8043,
+      "mixedFonts": [
+       "Geist",
+       "Instrument Serif italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "CREATIVE MINDS. BUSINESS INSTINCTS.",
+      "words": 4,
+      "chars": 35,
+      "lines": 2,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 9981,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "DISCOVER → GROW.",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 11306,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "DISCOVER",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 11603,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "STRATEGIZE",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.43,
+      "top": 11603,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "CREATE",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 11984,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "GROW",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.43,
+      "top": 11984,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "LET'S talk",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 99.8,
+      "vw": 13,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.73,
+      "top": 12639,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WEDIGITING",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 93.7,
+      "vw": 12.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.8,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 13855,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 38,
+     "maxLines": 4,
+     "over2Lines": 2,
+     "statements": 23,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 25
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 0.78,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0.14,
+       "mono": false
+      },
+      {
+       "family": "Geist Mono",
+       "share": 0.07,
+       "mono": true
+      },
+      {
+       "family": "Instrument Serif",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      10,
+      12,
+      14,
+      15,
+      16,
+      18,
+      22,
+      24,
+      26,
+      28,
+      30,
+      46,
+      48,
+      71,
+      94,
+      100
+     ],
+     "sizeCount": 16,
+     "notLoaded": [],
+     "body": {
+      "font": "Geist",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.4
+     },
+     "measureChars": 75,
+     "max": {
+      "size": 99.8,
+      "vw": 13,
+      "font": "Archivo",
+      "text": "Let's"
+     },
+     "monoShare": 0.07,
+     "monoProseShare": 0.07,
+     "monoFamilies": [
+      "Geist Mono"
+     ],
+     "monoSamples": [
+      "Digital marketing & creative studio — Ch",
+      "Scroll",
+      "What we do",
+      "01",
+      "01",
+      "02"
+     ],
+     "microLabels": 30,
+     "microLabelShare": 0.059,
+     "microSamples": [
+      "Digital marketing & creative studio — Ch",
+      "What we do",
+      "01",
+      "Selected work",
+      "02",
+      "Studio concept"
+     ],
+     "upperShare": 0.15,
+     "centerShare": 0,
+     "smallText": 14
+    },
+    "eyebrows": [
+     {
+      "text": "What we do",
+      "above": "ELEVEN DISCIPLINES. One GROWTH TEAM.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 1585
+     },
+     {
+      "text": "Selected work",
+      "above": "IDEAS, MADE VISIBLE.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3657
+     },
+     {
+      "text": "About Wedigiting",
+      "above": "We're a digital marketing and creative s",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 7994
+     },
+     {
+      "text": "Why choose us",
+      "above": "CREATIVE MINDS. BUSINESS INSTINCTS.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 9931
+     },
+     {
+      "text": "Our process",
+      "above": "DISCOVER → GROW.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 11257
+     },
+     {
+      "text": "01",
+      "above": "DISCOVER",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 11527
+     },
+     {
+      "text": "02",
+      "above": "STRATEGIZE",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 11527
+     },
+     {
+      "text": "03",
+      "above": "CREATE",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 11908
+     },
+     {
+      "text": "04",
+      "above": "GROW",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 11908
+     },
+     {
+      "text": "Have a project in mind?",
+      "above": "LET'S talk",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 12589
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 1585
+     },
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 1954
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 2081
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 2205
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 2328
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 2450
+     },
+     {
+      "text": "06",
+      "size": 11.5,
+      "top": 2573
+     },
+     {
+      "text": "07",
+      "size": 11.5,
+      "top": 2697
+     },
+     {
+      "text": "08",
+      "size": 11.5,
+      "top": 2824
+     },
+     {
+      "text": "09",
+      "size": 11.5,
+      "top": 2951
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 3657
+     },
+     {
+      "text": "01",
+      "size": 48,
+      "top": 4412
+     }
+    ],
+    "color": {
+     "bodyBg": "#0a0a09",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.05,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#10100f",
+       "top": 3513,
+       "hsl": {
+        "h": 60,
+        "s": 0.03,
+        "l": 0.06
+       }
+      },
+      {
+       "color": "#1b1a18",
+       "top": 3957,
+       "hsl": {
+        "h": 40,
+        "s": 0.06,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#0a0a09",
+       "top": 13065,
+       "hsl": {
+        "h": 60,
+        "s": 0.05,
+        "l": 0.04
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#a8a196",
+       "share": 0.67
+      },
+      {
+       "color": "#f3eee6",
+       "share": 0.21
+      },
+      {
+       "color": "#f3efe6",
+       "share": 0.05
+      },
+      {
+       "color": "#f2ede6",
+       "share": 0.03
+      },
+      {
+       "color": "#77716a",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ff5a1f",
+      "hsl": {
+       "h": 16,
+       "s": 1,
+       "l": 0.56
+      },
+      "fg": "#0a0a09"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's Talk"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.absolute.bottom-[8%] → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 6,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.7) 0%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, ",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101"
+     ],
+     "gradientText": 0,
+     "hairlines": 24,
+     "hairlineSamples": [
+      "div.relative.overflow-hidden 768px",
+      "ul.mt-16.border-t 688px",
+      "li.border-b.border-bone/10 688px",
+      "li.border-b.border-bone/10 688px",
+      "li.border-b.border-bone/10 688px"
+     ],
+     "outlinedBoxes": 3,
+     "dashed": 0,
+     "blurred": 9,
+     "roundedBoxes": 2,
+     "boxRadius": 99,
+     "squareMedia": 1,
+     "roundedMedia": 7,
+     "mediaRadius": 5,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 8343
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.31
+     },
+     {
+      "type": "img",
+      "ratio": 0.1
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "archivo",
+     "archivo fallback",
+     "geist",
+     "geist mono",
+     "instrument serif",
+     "instrument serif fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 14063,
+    "margins": {
+     "left": 40,
+     "right": 40
+    },
+    "sections": [
+     {
+      "sel": "section.relative.isolate",
+      "tag": "section",
+      "top": 0,
+      "height": 1355,
+      "words": 54,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "We turn",
+       "size": 71,
+       "tag": "h1"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 113,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.scroll-mt-20.py-24",
+      "tag": "section",
+      "top": 1441,
+      "height": 2072,
+      "words": 177,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Eleven disciplines.",
+       "size": 46,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 90,
+      "textLeft": 40,
+      "textRight": 90,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.scroll-mt-20.bg-ink-900",
+      "tag": "section",
+      "top": 3513,
+      "height": 4337,
+      "words": 181,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "01",
+       "size": 48,
+       "tag": "span"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 60,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-24.md:py-36",
+      "tag": "section",
+      "top": 7850,
+      "height": 1937,
+      "words": 143,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "We're a digital marketing and creative studio that",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 13,
+      "right": 40,
+      "textLeft": 13,
+      "textRight": 64,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.relative.overflow-hidden",
+      "tag": "section",
+      "top": 9787,
+      "height": 1325,
+      "words": 111,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Creative minds.",
+       "size": 46,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 94,
+      "textLeft": 40,
+      "textRight": 94,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-24.md:py-36",
+      "tag": "section",
+      "top": 11113,
+      "height": 1273,
+      "words": 120,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Discover → Grow.",
+       "size": 46,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 41,
+      "textLeft": 40,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.relative.isolate",
+      "tag": "section",
+      "top": 12385,
+      "height": 680,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.relative.overflow-hidden",
+      "tag": "footer",
+      "top": 13065,
+      "height": 998,
+      "words": 68,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Explore",
+       "size": 12,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 30,
+      "textLeft": 40,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 10920,
+      "height": 336
+     }
+    ],
+    "h1s": [
+     {
+      "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+      "size": 71,
+      "top": 177,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "“Branding. Advertising. Ideas.”",
+      "side": "left",
+      "px": 13
+     },
+     {
+      "text": "What we've always stood for",
+      "side": "left",
+      "px": 13
+     }
+    ],
+    "edges": [
+     {
+      "x": 40,
+      "n": 25
+     },
+     {
+      "x": 89,
+      "n": 4
+     },
+     {
+      "x": 433,
+      "n": 4
+     },
+     {
+      "x": 105,
+      "n": 1
+     },
+     {
+      "x": 306,
+      "n": 1
+     },
+     {
+      "x": 404,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 36,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.56,
+    0.4,
+    0.5,
+    0.14,
+    0.56,
+    1,
+    1,
+    0.99,
+    0.63,
+    0.57,
+    0.9,
+    1
+   ],
+   "motion": {
+    "elements": 40,
+    "css": 26,
+    "transitions": 1,
+    "scripted": 13,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 14546,
+     "screens": 17.2,
+     "words": 913,
+     "img": 8,
+     "video": 0,
+     "canvas": 0,
+     "svg": 44,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 7,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-crimson-folds.jpg&w=38",
+      "image?url=%2Fimages%2Fart-tangerine-sculpt.jpg&w",
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=64",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fart-ember-strands.jpg&w=64"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "✳"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+     "words": 7,
+     "chars": 43,
+     "lines": 6,
+     "size": 46.4,
+     "vw": 11.9,
+     "font": "Archivo",
+     "weight": 800,
+     "tracking": -0.035,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 179,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+     "words": 7,
+     "lines": 6,
+     "size": 46.4,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+      "words": 7,
+      "chars": 43,
+      "lines": 6,
+      "size": 46.4,
+      "vw": 11.9,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 179,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "SEO ✳",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SOCIAL MEDIA ✳",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.73,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTENT ✳",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "BRANDING ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.61,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "VIDEO ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "GRAPHIC DESIGN ✳",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.83,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "WEBSITES ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.59,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "MOBILE APPS ✳",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.7,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "E-COMMERCE ✳",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.71,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ANALYTICS ✳",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "EMAIL ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.45,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SEO ✳",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "SOCIAL MEDIA ✳",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.73,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTENT ✳",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.57,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "BRANDING ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "VIDEO ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.45,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "GRAPHIC DESIGN ✳",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.83,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "WEBSITES ✳",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.59,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "MOBILE APPS ✳",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.7,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "E-COMMERCE ✳",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.71,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ANALYTICS ✳",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "EMAIL ✳",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.45,
+      "top": 1375,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "ELEVEN DISCIPLINES. One GROWTH TEAM.",
+      "words": 5,
+      "chars": 36,
+      "lines": 4,
+      "size": 38.4,
+      "vw": 9.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1581,
+      "mixedFonts": [
+       "Archivo",
+       "Instrument Serif italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "IDEAS, MADE VISIBLE.",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 38.4,
+      "vw": 9.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4038,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "01",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 4516,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "A warm, modular identity system",
+      "words": 5,
+      "chars": 31,
+      "lines": 2,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4645,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "02",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 5259,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Commerce experience & dashboard",
+      "words": 4,
+      "chars": 31,
+      "lines": 2,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5388,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "03",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 5975,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Social-first launch campaign",
+      "words": 3,
+      "chars": 28,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6104,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "04",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 6515,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Brand film in light and shadow",
+      "words": 6,
+      "chars": 30,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6644,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "We're a digital marketing and creative studio that believes great ideas deserve great execution — and that both should lead to real business growth.",
+      "words": 24,
+      "chars": 148,
+      "lines": 6,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7139,
+      "mixedFonts": [
+       "Geist",
+       "Instrument Serif italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "“Branding. Advertising. Ideas.”",
+      "words": 3,
+      "chars": 31,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Instrument Serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.51,
+      "top": 8600,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "CREATIVE MINDS. BUSINESS INSTINCTS.",
+      "words": 4,
+      "chars": 35,
+      "lines": 4,
+      "size": 38.4,
+      "vw": 9.8,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 8932,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "CREATIVE THINKING",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 9258,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "STRATEGIC EXECUTION",
+      "words": 2,
+      "chars": 19,
+      "lines": 2,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 9557,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "BUSINESS-FOCUSED SOLUTIONS",
+      "words": 2,
+      "chars": 26,
+      "lines": 2,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 9881,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "CONTINUOUS IMPROVEMENT",
+      "words": 2,
+      "chars": 22,
+      "lines": 2,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 10233,
+      "tag": "h3",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 47,
+     "maxLines": 6,
+     "over2Lines": 4,
+     "statements": 24,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 25
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 0.78,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0.14,
+       "mono": false
+      },
+      {
+       "family": "Geist Mono",
+       "share": 0.07,
+       "mono": true
+      },
+      {
+       "family": "Instrument Serif",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      10,
+      12,
+      14,
+      15,
+      16,
+      18,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      38,
+      46,
+      48,
+      56
+     ],
+     "sizeCount": 16,
+     "notLoaded": [],
+     "body": {
+      "font": "Geist",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.4
+     },
+     "measureChars": 39,
+     "max": {
+      "size": 56,
+      "vw": 14.4,
+      "font": "Archivo",
+      "text": "Let's"
+     },
+     "monoShare": 0.07,
+     "monoProseShare": 0.07,
+     "monoFamilies": [
+      "Geist Mono"
+     ],
+     "monoSamples": [
+      "Digital marketing & creative studio — Ch",
+      "Scroll",
+      "What we do",
+      "01",
+      "01",
+      "02"
+     ],
+     "microLabels": 30,
+     "microLabelShare": 0.06,
+     "microSamples": [
+      "Digital marketing & creative studio — Ch",
+      "What we do",
+      "01",
+      "Selected work",
+      "02",
+      "Studio concept"
+     ],
+     "upperShare": 0.15,
+     "centerShare": 0,
+     "smallText": 14
+    },
+    "eyebrows": [
+     {
+      "text": "What we do",
+      "above": "ELEVEN DISCIPLINES. One GROWTH TEAM.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 1532
+     },
+     {
+      "text": "Selected work",
+      "above": "IDEAS, MADE VISIBLE.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3989
+     },
+     {
+      "text": "Branding",
+      "above": "A warm, modular identity system",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": true,
+      "size": 9.9,
+      "top": 4601
+     },
+     {
+      "text": "Website Development",
+      "above": "Commerce experience & dashboard",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": true,
+      "size": 9.9,
+      "top": 5343
+     },
+     {
+      "text": "Social Media",
+      "above": "Social-first launch campaign",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": true,
+      "size": 9.9,
+      "top": 6059
+     },
+     {
+      "text": "Video Production",
+      "above": "Brand film in light and shadow",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": true,
+      "size": 9.9,
+      "top": 6599
+     },
+     {
+      "text": "About Wedigiting",
+      "above": "We're a digital marketing and creative s",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 7090
+     },
+     {
+      "text": "Why choose us",
+      "above": "CREATIVE MINDS. BUSINESS INSTINCTS.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 8883
+     },
+     {
+      "text": "Our process",
+      "above": "DISCOVER → GROW.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 10630
+     },
+     {
+      "text": "01",
+      "above": "DISCOVER",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 10921
+     },
+     {
+      "text": "02",
+      "above": "STRATEGIZE",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 11264
+     },
+     {
+      "text": "03",
+      "above": "CREATE",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 11606
+     },
+     {
+      "text": "04",
+      "above": "GROW",
+      "upper": false,
+      "tracked": false,
+      "mono": true,
+      "pill": true,
+      "size": 14,
+      "top": 11975
+     },
+     {
+      "text": "Have a project in mind?",
+      "above": "LET'S talk",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 12481
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 1532
+     },
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 1945
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 2114
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 2277
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 2435
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 2594
+     },
+     {
+      "text": "06",
+      "size": 11.5,
+      "top": 2752
+     },
+     {
+      "text": "07",
+      "size": 11.5,
+      "top": 2916
+     },
+     {
+      "text": "08",
+      "size": 11.5,
+      "top": 3084
+     },
+     {
+      "text": "09",
+      "size": 11.5,
+      "top": 3252
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 3989
+     },
+     {
+      "text": "01",
+      "size": 48,
+      "top": 4516
+     }
+    ],
+    "color": {
+     "bodyBg": "#0a0a09",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.05,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#10100f",
+       "top": 3893,
+       "hsl": {
+        "h": 60,
+        "s": 0.03,
+        "l": 0.06
+       }
+      },
+      {
+       "color": "#1b1a18",
+       "top": 4881,
+       "hsl": {
+        "h": 40,
+        "s": 0.06,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#0a0a09",
+       "top": 13002,
+       "hsl": {
+        "h": 60,
+        "s": 0.05,
+        "l": 0.04
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#a8a196",
+       "share": 0.67
+      },
+      {
+       "color": "#f3eee6",
+       "share": 0.21
+      },
+      {
+       "color": "#f3efe6",
+       "share": 0.05
+      },
+      {
+       "color": "#f2ede6",
+       "share": 0.03
+      },
+      {
+       "color": "#77716a",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#0a0a0a",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 0.04
+      },
+      "fg": "#f3eee6"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 8,
+     "inHero": 0,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.absolute.bottom-[8%] → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 6,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.7) 0%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, ",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101"
+     ],
+     "gradientText": 0,
+     "hairlines": 24,
+     "hairlineSamples": [
+      "div.relative.overflow-hidden 390px",
+      "ul.mt-16.border-t 350px",
+      "li.border-b.border-bone/10 350px",
+      "li.border-b.border-bone/10 350px",
+      "li.border-b.border-bone/10 350px"
+     ],
+     "outlinedBoxes": 2,
+     "dashed": 0,
+     "blurred": 9,
+     "roundedBoxes": 2,
+     "boxRadius": 99,
+     "squareMedia": 1,
+     "roundedMedia": 6,
+     "mediaRadius": 5,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 7650
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.29
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 73,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "archivo",
+     "archivo fallback",
+     "geist",
+     "geist mono",
+     "instrument serif",
+     "instrument serif fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 14546,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.relative.isolate",
+      "tag": "section",
+      "top": 0,
+      "height": 1350,
+      "words": 54,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "We turn",
+       "size": 46,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.scroll-mt-20.py-24",
+      "tag": "section",
+      "top": 1436,
+      "height": 2458,
+      "words": 177,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Eleven disciplines.",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 32,
+      "textLeft": 20,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.scroll-mt-20.bg-ink-900",
+      "tag": "section",
+      "top": 3893,
+      "height": 3100,
+      "words": 181,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "01",
+       "size": 48,
+       "tag": "span"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-24.md:py-36",
+      "tag": "section",
+      "top": 6994,
+      "height": 1793,
+      "words": 143,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "We're a digital marketing and creative studio that",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 20,
+      "textLeft": 17,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.pointer-events-none.absolute",
+      "tag": "div",
+      "top": 10170,
+      "height": 576,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.container-site.relative",
+      "tag": "div",
+      "top": 8883,
+      "height": 1527,
+      "words": 88,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Creative minds.",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 50,
+      "textLeft": 20,
+      "textRight": 50,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-24.md:py-36",
+      "tag": "section",
+      "top": 10506,
+      "height": 1835,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.relative.isolate",
+      "tag": "section",
+      "top": 12341,
+      "height": 661,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.relative.overflow-hidden",
+      "tag": "footer",
+      "top": 13002,
+      "height": 1545,
+      "words": 68,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Explore",
+       "size": 12,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 32,
+      "textLeft": 20,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 10056,
+      "height": 2284
+     }
+    ],
+    "h1s": [
+     {
+      "text": "WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.",
+      "size": 46,
+      "top": 179,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 25
+     },
+     {
+      "x": 49,
+      "n": 6
+     },
+     {
+      "x": 127,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 32,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "2 headline(s) wrap past two lines at 1440px: \"WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.\" → 6 lines (7 words, 132.5px); \"ELEVEN DISCIPLINES. One GROWTH TEAM.\" → 3 lines (5 words, 86.4px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 1440,
+   "message": "25 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "10 eyebrow/kicker label(s) above headings: \"Branding\" (pill) above \"A warm, modular identity system\"; \"Website Development\" (pill) above \"Commerce experience & dashboard\"; \"Social Media\" (pill) above \"Social-first launch campaign\"; \"Video Production\" (pill) above \"Brand film in light and shadow\"; \"About Wedigiting\" above \"We're a digital marketing and creative s\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "mono",
+   "width": 1440,
+   "message": "Monospace type outside code: Geist Mono — e.g. \"Digital marketing & creative studio — Ch\", \"Scroll\", \"What we do\", \"01\"",
+   "fix": "Set it in the text face. Monospace is for literal code inside <pre>/<code> only.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01\", \"01\", \"02\", \"03\", \"04\", \"05\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "30 tiny uppercase letter-spaced labels (e.g. \"Digital marketing & creative studio — Ch\", \"What we do\", \"01\", \"Selected work\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "emoji",
+   "width": 1440,
+   "message": "Emoji in the page: ✳",
+   "fix": "Remove. Use words or real imagery.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "6 gradient fill(s): div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.7) 0%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0,  | div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101 | div.absolute.inset-0 → linear-gradient(to top, oklab(0.144335 -0.000621893 0.00210144 / 0.8) 0%, oklab(0.144335 -0.000621893 0.002101",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "1 box-shadow(s) on elements at rest: div.absolute.bottom-[8%] → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "25 thin rule(s)/divider line(s): div.relative.overflow-hidden 1440px | ul.mt-16.border-t 1296px | li.border-b.border-bone/10 1296px | li.border-b.border-bone/10 1296px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "3 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "glass",
+   "width": 1440,
+   "message": "9 backdrop-blur surfaces.",
+   "fix": "One blurred sticky bar at most; glass cards are a tell.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (text #f3eee6, text #f3efe6, text #f2ede6).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-count",
+   "width": 1440,
+   "message": "3 typefaces in use (Geist, Archivo, Geist Mono).",
+   "fix": "Two at most.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "19 different font sizes (10, 12, 14, 15, 16, 18, 24, 30, 32, 33, 36, 37, 40, 49, 80, 86, 133, 176, 187).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "14 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "2 headline(s) wrap past two lines at 768px: \"WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.\" → 4 lines (7 words, 70.7px); \"We're a digital marketing and creative studio th\" → 3 lines (24 words, 28px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 768,
+   "message": "2 text block(s) sit within 16px of the screen edge: \"“Branding. Advertising. Ideas.\" (13px from the left); \"What we've always stood for\" (13px from the left)",
+   "fix": "Keep text inside the page margin (16–32px or more). Only display type deliberately bled past the edge may touch it."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "4 headline(s) wrap past two lines at 390px: \"WE TURN DIGITAL IDEAS INTO BUSINESS GROWTH.\" → 6 lines (7 words, 46.4px); \"ELEVEN DISCIPLINES. One GROWTH TEAM.\" → 4 lines (5 words, 38.4px); \"We're a digital marketing and creative studio th\" → 6 lines (24 words, 28px); \"CREATIVE MINDS. BUSINESS INSTINCTS.\" → 4 lines (4 words, 38.4px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "outlined-box",
+   "width": 390,
+   "message": "2 box(es) drawn with a 1px outline.",
+   "fix": "Prefer a filled surface or no box."
+  },
+  {
+   "level": "WARN",
+   "id": "first-action",
+   "width": 390,
+   "message": "No visible button in the first phone screen.",
+   "fix": "On a phone the first screen still holds the headline, the supporting sentence and the action; move navigation into one row or a menu so it does not push them down."
+  },
+  {
+   "level": "FAIL",
+   "id": "blank-gap",
+   "width": 390,
+   "message": "1 stretch(es) of the page hold nothing at all: 2284px at 10056px (the screen is 844px tall).",
+   "fix": "Close the gap: a section gap is 120–240px on desktop and 72–112px on a phone. Look for a min-height: 100vh on a short section, an empty grid row, a hidden element still holding its space, or a reveal that never fired. A deliberate rest is a placed picture or colour field, not nothing."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\before\\desktop-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\before\\desktop-page-02.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\before\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\before\\tablet-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\before\\tablet-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\before\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\before\\mobile-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\before\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

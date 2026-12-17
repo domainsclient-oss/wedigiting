@@ -1,0 +1,2153 @@
+{
+ "url": "http://localhost:3100/",
+ "at": "2026-12-11T09:06:27.487Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.71,
+    0.46,
+    0.46,
+    0.71,
+    0.94,
+    0.97,
+    0.74,
+    0.75,
+    0.97,
+    1
+   ],
+   "motion": {
+    "elements": 78,
+    "css": 1,
+    "transitions": 74,
+    "scripted": 3,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 8502,
+     "screens": 9.4,
+     "words": 653,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=75",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=384&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=384&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=384&q=75",
+      "image?url=%2Fimages%2Fsvc-mobile.jpg&w=384&q=75",
+      "image?url=%2Fimages%2Fsvc-seo.jpg&w=750&q=75",
+      "image?url=%2Fimages%2Fsvc-branding.jpg&w=640&q=7",
+      "image?url=%2Fimages%2Fsvc-content.jpg&w=640&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "We turn digital ideas into business growth.",
+     "words": 7,
+     "chars": 43,
+     "lines": 2,
+     "size": 129.6,
+     "vw": 9,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.98,
+     "top": 259,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "We turn digital ideas into business growth.",
+     "words": 7,
+     "lines": 2,
+     "size": 129.6,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "We turn digital ideas into business growth.",
+      "words": 7,
+      "chars": 43,
+      "lines": 2,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.98,
+      "top": 259,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Eleven services, one team.",
+      "words": 4,
+      "chars": 26,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 1087,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Studio concepts",
+      "words": 2,
+      "chars": 15,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.22,
+      "top": 3310,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Who we are",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5163,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How a project grows",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 5863,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.98,
+      "top": 6843,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 7084,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 7272,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.98,
+      "top": 7407,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info@wedigiting.com",
+      "words": 1,
+      "chars": 19,
+      "lines": 1,
+      "size": 123.8,
+      "vw": 8.6,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.61,
+      "top": 8288,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      19,
+      20,
+      26,
+      64,
+      124,
+      130
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 19,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 55,
+     "max": {
+      "size": 129.6,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "text": "We turn digital ideas"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.11,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 443,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 900,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#efeeea",
+       "share": 0.53
+      },
+      {
+       "color": "#0e0d0c",
+       "share": 0.45
+      },
+      {
+       "color": "#11100f",
+       "share": 0.01
+      },
+      {
+       "color": "#c2380a",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#efeeea",
+      "hsl": {
+       "h": 48,
+       "s": 0.14,
+       "l": 0.93
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 2,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk",
+      "Start a project"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 9,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 10,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1198
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 8502,
+    "margins": {
+     "left": 72,
+     "right": 72
+    },
+    "sections": [
+     {
+      "sel": "section.hero-waterline.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "We turn digital ideas",
+       "size": 130,
+       "tag": "h1"
+      },
+      "left": 262,
+      "right": 262,
+      "textLeft": 262,
+      "textRight": 262,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.field-char.scroll-mt-0",
+      "tag": "section",
+      "top": 900,
+      "height": 2250,
+      "words": 106,
+      "media": 0,
+      "middle": 4666,
+      "heading": {
+       "text": "Eleven services, one team.",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 0,
+      "textLeft": 72,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": true
+     },
+     {
+      "sel": "section.field-paper.chapter",
+      "tag": "section",
+      "top": 3150,
+      "height": 1853,
+      "words": 69,
+      "media": 6,
+      "middle": 16,
+      "heading": {
+       "text": "Studio concepts",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 5003,
+      "height": 700,
+      "words": 117,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Who we are",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 102,
+      "textLeft": 72,
+      "textRight": 102,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 5703,
+      "height": 979,
+      "words": 86,
+      "media": 4,
+      "middle": 24,
+      "heading": {
+       "text": "How a project grows",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 83,
+      "textLeft": 72,
+      "textRight": 83,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 6683,
+      "height": 1100,
+      "words": 10,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 130,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 760,
+      "textLeft": 72,
+      "textRight": 760,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 7782,
+      "height": 720,
+      "words": 39,
+      "media": 0,
+      "middle": 180,
+      "heading": {
+       "text": "info",
+       "size": 124,
+       "tag": "span"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 4840,
+      "height": 312
+     },
+     {
+      "top": 5544,
+      "height": 308
+     },
+     {
+      "top": 6520,
+      "height": 356
+     }
+    ],
+    "h1s": [
+     {
+      "text": "We turn digital ideas into business growth.",
+      "size": 130,
+      "top": 259,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 72,
+      "n": 9
+     },
+     {
+      "x": 744,
+      "n": 2
+     },
+     {
+      "x": 842,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 12,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.14,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 240,
+     "h": 780
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.84,
+    0.78,
+    0.83,
+    0.76,
+    0.96,
+    0.95,
+    0.96,
+    0.77,
+    0.65,
+    0.81,
+    0.8,
+    1
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 1,
+    "transitions": 34,
+    "scripted": 3,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 12031,
+     "screens": 11.7,
+     "words": 623,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=82",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=384&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=384&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=384&q=75",
+      "image?url=%2Fimages%2Fsvc-mobile.jpg&w=384&q=75",
+      "image?url=%2Fimages%2Fsvc-seo.jpg&w=828&q=75",
+      "image?url=%2Fimages%2Fsvc-branding.jpg&w=750&q=7",
+      "image?url=%2Fimages%2Fsvc-content.jpg&w=750&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "We turn digital ideas into business growth.",
+     "words": 7,
+     "chars": 43,
+     "lines": 2,
+     "size": 69.1,
+     "vw": 9,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.96,
+     "top": 410,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "We turn digital ideas into business growth.",
+     "words": 7,
+     "lines": 2,
+     "size": 69.1,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "We turn digital ideas into business growth.",
+      "words": 7,
+      "chars": 43,
+      "lines": 2,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 410,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Eleven services, one team.",
+      "words": 4,
+      "chars": 26,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1136,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Studio concepts",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4260,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Who we are",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7312,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How a project grows",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 8004,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 10710,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 10839,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 10939,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 11011,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info@wedigiting.com",
+      "words": 1,
+      "chars": 19,
+      "lines": 1,
+      "size": 66,
+      "vw": 8.6,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.65,
+      "top": 11851,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      18,
+      20,
+      23,
+      45,
+      66,
+      69
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 17.9,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 60,
+     "max": {
+      "size": 69.1,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "text": "We turn digital ideas"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.12,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 517,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 1024,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#e2e0da",
+       "top": 4480,
+       "hsl": {
+        "h": 45,
+        "s": 0.12,
+        "l": 0.87
+       }
+      },
+      {
+       "color": "#ff7a45",
+       "top": 9119,
+       "hsl": {
+        "h": 17,
+        "s": 1,
+        "l": 0.64
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#efeeea",
+       "share": 0.51
+      },
+      {
+       "color": "#0e0d0c",
+       "share": 0.47
+      },
+      {
+       "color": "#c2380a",
+       "share": 0.01
+      },
+      {
+       "color": "#0f0e0d",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#efeeea",
+      "hsl": {
+       "h": 48,
+       "s": 0.14,
+       "l": 0.93
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 13,
+     "inHero": 2,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk",
+      "Start a project"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 10,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 11,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1288
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 12031,
+    "margins": {
+     "left": 40,
+     "right": 40
+    },
+    "sections": [
+     {
+      "sel": "section.hero-waterline.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 1024,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "We turn digital ideas",
+       "size": 69,
+       "tag": "h1"
+      },
+      "left": 44,
+      "right": 44,
+      "textLeft": 44,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.field-char.scroll-mt-0",
+      "tag": "section",
+      "top": 1024,
+      "height": 3124,
+      "words": 269,
+      "media": 0,
+      "middle": 7,
+      "heading": {
+       "text": "Eleven services, one team.",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 63,
+      "textLeft": 40,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.chapter",
+      "tag": "section",
+      "top": 4148,
+      "height": 3052,
+      "words": 69,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Studio concepts",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 7200,
+      "height": 693,
+      "words": 117,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Who we are",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 53,
+      "textLeft": 40,
+      "textRight": 53,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 7892,
+      "height": 2706,
+      "words": 86,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "How a project grows",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 102,
+      "textLeft": 40,
+      "textRight": 297,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 10598,
+      "height": 613,
+      "words": 12,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 69,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 383,
+      "textLeft": 40,
+      "textRight": 383,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 11211,
+      "height": 819,
+      "words": 39,
+      "media": 0,
+      "middle": 43,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 728,
+      "height": 400
+     },
+     {
+      "top": 11444,
+      "height": 360
+     }
+    ],
+    "h1s": [
+     {
+      "text": "We turn digital ideas into business growth.",
+      "size": 69,
+      "top": 410,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 12
+     }
+    ],
+    "leftBlocks": 12,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.82,
+    0.83,
+    0.91,
+    0.92,
+    0.76,
+    0.96,
+    0.93,
+    0.99,
+    0.59,
+    0.79,
+    0.79,
+    1
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 1,
+    "transitions": 34,
+    "scripted": 3,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 9740,
+     "screens": 11.5,
+     "words": 624,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fart-orange-layers.jpg&w=64",
+      "image?url=%2Fimages%2Fsvc-web.jpg&w=256&q=75",
+      "image?url=%2Fimages%2Fsvc-social.jpg&w=256&q=75",
+      "image?url=%2Fimages%2Fsvc-video.jpg&w=256&q=75",
+      "image?url=%2Fimages%2Fsvc-mobile.jpg&w=256&q=75",
+      "image?url=%2Fimages%2Fsvc-seo.jpg&w=640&q=75",
+      "image?url=%2Fimages%2Fsvc-branding.jpg&w=384&q=7",
+      "image?url=%2Fimages%2Fsvc-content.jpg&w=384&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "We turn digital ideas into business growth.",
+     "words": 7,
+     "chars": 43,
+     "lines": 2,
+     "size": 40.6,
+     "vw": 10.4,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 295,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "We turn digital ideas into business growth.",
+     "words": 7,
+     "lines": 2,
+     "size": 40.6,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "We turn digital ideas into business growth.",
+      "words": 7,
+      "chars": 43,
+      "lines": 2,
+      "size": 40.6,
+      "vw": 10.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 295,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Eleven services, one team.",
+      "words": 4,
+      "chars": 26,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 956,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Studio concepts",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3941,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Who we are",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6075,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How a project grows",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6925,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Talk to us",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 8810,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 98407 79113",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 8875,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "WhatsApp us",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 8926,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "Chennai, India",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 8963,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "info @wedigiting.com",
+      "words": 2,
+      "chars": 20,
+      "lines": 2,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.59,
+      "top": 9523,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      17,
+      20,
+      33,
+      35,
+      41
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.7
+     },
+     "measureChars": 34,
+     "max": {
+      "size": 40.6,
+      "vw": 10.4,
+      "font": "Bricolage Grotesque",
+      "text": "We turn digital ideas"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.11,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0e0d0c",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#efeeea",
+       "top": 0,
+       "hsl": {
+        "h": 48,
+        "s": 0.14,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#ff5a1f",
+       "top": 349,
+       "hsl": {
+        "h": 16,
+        "s": 1,
+        "l": 0.56
+       }
+      },
+      {
+       "color": "#0e0d0c",
+       "top": 844,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#efeeea",
+       "share": 0.51
+      },
+      {
+       "color": "#0e0d0c",
+       "share": 0.47
+      },
+      {
+       "color": "#c2380a",
+       "share": 0.01
+      },
+      {
+       "color": "#0f0e0d",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#efeeea",
+      "hsl": {
+       "h": 48,
+       "s": 0.14,
+       "l": 0.93
+      },
+      "fg": "#0e0d0c"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 13,
+     "inHero": 2,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Let's talk",
+      "Start a project"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 11,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1144
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 9740,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.hero-waterline.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 844,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "We turn digital ideas",
+       "size": 41,
+       "tag": "h1"
+      },
+      "left": 21,
+      "right": 21,
+      "textLeft": 21,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#services.field-char.scroll-mt-0",
+      "tag": "section",
+      "top": 844,
+      "height": 2985,
+      "words": 269,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Eleven services, one team.",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 29,
+      "textLeft": 20,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.chapter",
+      "tag": "section",
+      "top": 3829,
+      "height": 2135,
+      "words": 69,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Studio concepts",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-ember.chapter",
+      "tag": "section",
+      "top": 5963,
+      "height": 849,
+      "words": 117,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Who we are",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 22,
+      "textLeft": 20,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-char.chapter",
+      "tag": "section",
+      "top": 6813,
+      "height": 1885,
+      "words": 86,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "How a project grows",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 24,
+      "textLeft": 20,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field-paper.pt-28",
+      "tag": "section",
+      "top": 8698,
+      "height": 367,
+      "words": 12,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Talk to us",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 181,
+      "textLeft": 20,
+      "textRight": 181,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.field-ember.flex",
+      "tag": "footer",
+      "top": 9065,
+      "height": 675,
+      "words": 39,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "info",
+       "size": 35,
+       "tag": "span"
+      },
+      "left": 20,
+      "right": 57,
+      "textLeft": 20,
+      "textRight": 57,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 652,
+      "height": 300
+     }
+    ],
+    "h1s": [
+     {
+      "text": "We turn digital ideas into business growth.",
+      "size": 41,
+      "top": 295,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 12
+     }
+    ],
+    "leftBlocks": 12,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "lopsided",
+   "width": 768,
+   "message": "A section keeps its content on one side and leaves 383px of the width empty: \"Talk to us\".",
+   "fix": "Fill the other side with what the section has (its picture, a second column, the figure), or defend the void in one sentence."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-home\\desktop-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-home\\desktop-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-home\\desktop-page-02.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-home\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-home\\tablet-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-home\\tablet-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-home\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\projects\\wedigiting\\.taste-skill\\after-home\\mobile-fold.jpg",
+   "pages": [
+    "D:\\projects\\wedigiting\\.taste-skill\\after-home\\mobile-page-01.jpg",
+    "D:\\projects\\wedigiting\\.taste-skill\\after-home\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
