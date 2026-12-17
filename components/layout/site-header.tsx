@@ -60,10 +60,10 @@ export function SiteHeader() {
             : cn("bg-transparent", darkTop && !open ? "text-paper" : "text-char"),
         )}
       >
-        <div className="container-site flex h-18 items-center justify-between gap-6 md:h-20">
+        <div className="container-site flex h-18 items-center justify-between gap-3 sm:gap-6 md:h-20">
           <Logo onClick={() => setOpen(false)} />
 
-          <nav aria-label="Main" className="hidden lg:block" onPointerLeave={() => setHovered(null)}>
+          <nav aria-label="Main" className="hidden lg:ml-auto lg:block" onPointerLeave={() => setHovered(null)}>
             <ul className="flex items-center gap-0.5 rounded-full border border-current/12 bg-current/[0.04] p-1 backdrop-blur-md">
               {mainNav.map((item, i) => {
                 const active = isActive(pathname, item.href);
@@ -103,7 +103,7 @@ export function SiteHeader() {
               className={buttonClasses({
                 variant: open ? "char" : "ember",
                 className: cn(
-                  "h-11 gap-2 px-4 sm:gap-3 sm:px-5",
+                  "h-11 gap-2 px-4 whitespace-nowrap sm:gap-3 sm:px-5",
                   darkTop && !solid && !open && "shadow-[0_0_2.5rem_rgb(255_90_31/0.35)]",
                 ),
               })}

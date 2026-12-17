@@ -2,17 +2,25 @@ import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
-/** Wordmark: the brand's orange "W" square beside the name. Colour follows the field via currentColor. */
+/** The brand lockup (orange mark + white "WEDIGITING") used in the header and footer. */
 export function Logo({ className, onClick }: { className?: string; onClick?: () => void }) {
   return (
     <Link
       href="/"
       onClick={onClick}
       aria-label="Wedigiting, home"
-      className={cn("group inline-flex items-center gap-2.5", className)}
+      className={cn("group inline-flex shrink-0 items-center", className)}
     >
-      <LogoMark className="size-8 transition-transform duration-500 ease-[var(--ease)] group-hover:-translate-y-0.5" />
-      <span className="text-[1.25rem] font-semibold tracking-[-0.04em] [font-variation-settings:'wdth'_88]">Wedigiting</span>
+      <Image
+        src="/images/wedigiting-logo-white.png"
+        alt=""
+        aria-hidden
+        width={190}
+        height={30}
+        loading="eager"
+        sizes="190px"
+        className="h-5 w-auto transition-transform min-[400px]:h-6 duration-500 ease-[var(--ease)] group-hover:-translate-y-0.5 sm:h-[30px]"
+      />
     </Link>
   );
 }
