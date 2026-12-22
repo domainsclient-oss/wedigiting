@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baseOpenGraph } from "@/lib/site";
 import Link from "next/link";
 import { work } from "@/lib/work";
 import { PageHero } from "@/components/sections/shared/page-hero";
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Concept projects from Wedigiting: explorations in branding, web, social, video, mobile and analytics that show how we approach creative work.",
   alternates: { canonical: "/work" },
-  openGraph: { url: "/work", title: "Our Work | Wedigiting" },
+  openGraph: { ...baseOpenGraph, url: "/work", title: "Our Work | Wedigiting" },
 };
 
 export default function WorkPage() {

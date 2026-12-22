@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { MotionProvider } from "@/components/motion/motion-provider";
 import { RevealObserver } from "@/components/motion/reveal";
-import { site } from "@/lib/site";
+import { baseOpenGraph, site } from "@/lib/site";
 
 const brico = Bricolage_Grotesque({
   variable: "--font-brico",
@@ -44,19 +44,16 @@ export const metadata: Metadata = {
     "creative agency",
   ],
   openGraph: {
-    type: "website",
-    siteName: site.name,
-    locale: "en_IN",
+    ...baseOpenGraph,
     url: "/",
     title: "Wedigiting | We turn digital ideas into business growth",
     description: site.description,
-    images: [{ url: "/images/art-crimson-folds.jpg", width: 2000, height: 1333, alt: "Orange paper folds on a dark ground" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Wedigiting | We turn digital ideas into business growth",
     description: site.description,
-    images: ["/images/art-crimson-folds.jpg"],
+    // Image comes from app/twitter-image.tsx.
   },
   alternates: { canonical: "/" },
 };

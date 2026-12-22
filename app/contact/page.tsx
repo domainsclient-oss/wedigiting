@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import { site, whatsappLink } from "@/lib/site";
+import { baseOpenGraph, site, whatsappLink } from "@/lib/site";
 import { ContactForm } from "@/components/contact/contact-form";
 import { PageHero } from "@/components/sections/shared/page-hero";
 import { ConversationScene } from "@/components/sections/contact/conversation-scene";
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Talk to Wedigiting about your next project. Call +91 98407 79113, email info@wedigiting.com or send an enquiry on WhatsApp.",
   alternates: { canonical: "/contact" },
-  openGraph: { url: "/contact", title: "Contact Wedigiting" },
+  openGraph: { ...baseOpenGraph, url: "/contact", title: "Contact Wedigiting" },
 };
 
 const lines = [

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baseOpenGraph } from "@/lib/site";
 import Image from "next/image";
 import { approach, expertise } from "@/lib/content";
 import { PageHero } from "@/components/sections/shared/page-hero";
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
   description:
     "Meet Wedigiting, a Chennai digital marketing and creative agency combining strategy, design and technology to help businesses grow.",
   alternates: { canonical: "/about" },
-  openGraph: { url: "/about", title: "About Wedigiting" },
+  openGraph: { ...baseOpenGraph, url: "/about", title: "About Wedigiting" },
 };
 
 /** One picture per discipline, in the same order as `expertise`. */

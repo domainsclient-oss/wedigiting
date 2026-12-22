@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baseOpenGraph } from "@/lib/site";
 import { ArrowDownRight, Check } from "lucide-react";
 import { electricalServices } from "@/lib/electrical-services";
 import { PageHero } from "@/components/sections/shared/page-hero";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   description:
     "Electrical contracting, plumbing contracting, CCTV surveillance systems and networking & IT infrastructure, installed by one Wedigiting team.",
   alternates: { canonical: "/electrical-services" },
-  openGraph: { url: "/electrical-services", title: "Electrical Services | Wedigiting" },
+  openGraph: { ...baseOpenGraph, url: "/electrical-services", title: "Electrical Services | Wedigiting" },
 };
 
 export default function ElectricalServicesPage() {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baseOpenGraph } from "@/lib/site";
 import { ArrowDownRight, Check } from "lucide-react";
 import { services } from "@/lib/services";
 import { PageHero } from "@/components/sections/shared/page-hero";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   description:
     "Digital marketing services: SEO, social media marketing, content, branding, video production, graphic design, mobile apps, websites and analytics, all from one Wedigiting team.",
   alternates: { canonical: "/digital-marketing-services" },
-  openGraph: { url: "/digital-marketing-services", title: "Digital Marketing Services | Wedigiting" },
+  openGraph: { ...baseOpenGraph, url: "/digital-marketing-services", title: "Digital Marketing Services | Wedigiting" },
 };
 
 export default function ServicesPage() {

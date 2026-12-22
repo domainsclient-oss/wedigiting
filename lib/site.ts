@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+
 export const site = {
   name: "Wedigiting",
   url: "https://wedigiting.com",
@@ -24,6 +26,25 @@ export const site = {
     { label: "X (Twitter)", href: "https://twitter.com/wedigiting", icon: "x" },
   ],
 } as const;
+
+/**
+ * Open Graph fields every page shares. A page's `openGraph` replaces the layout's
+ * whole object (no deep merge), so pages must spread this in or they lose the
+ * share image, site name and locale. The image is served by app/opengraph-image.tsx.
+ */
+export const baseOpenGraph: NonNullable<Metadata["openGraph"]> = {
+  type: "website",
+  siteName: site.name,
+  locale: "en_IN",
+  images: [
+    {
+      url: "/opengraph-image",
+      width: 1200,
+      height: 630,
+      alt: "Wedigiting — Digital marketing & creative agency in Chennai",
+    },
+  ],
+};
 
 export type NavItem = { label: string; href: string };
 
