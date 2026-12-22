@@ -1,8 +1,28 @@
 import type { Metadata } from "next";
 
+/**
+ * The address this deployment is actually served from. Share previews (og:image,
+ * og:url), the sitemap and robots.txt are built from it, so it must point at this
+ * Next.js site. Hard-coding wedigiting.com broke WhatsApp previews while that domain
+ * still served the old Apache site: the image URL there returns HTML.
+ *
+ * 1. NEXT_PUBLIC_SITE_URL, if set (an explicit override).
+ * 2. On Vercel, the project's production domain: wedigiting.vercel.app today, and
+ *    wedigiting.com by itself once that domain is added to the Vercel project.
+ * 3. Otherwise wedigiting.com.
+ * Server-only: client components must not read `site.url`.
+ */
+function resolveSiteUrl() {
+  const explicit = process.env.NEXT_PUBLIC_SITE_URL;
+  if (explicit) return explicit.replace(/\/$/, "");
+  const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+  if (vercel) return `https://${vercel}`;
+  return "https://wedigiting.com";
+}
+
 export const site = {
   name: "Wedigiting",
-  url: "https://wedigiting.com",
+  url: resolveSiteUrl(),
   tagline: "Digital marketing & creative agency",
   description:
     "Wedigiting is a digital marketing and creative agency in Chennai. We combine strategy, design and technology (SEO, social media, branding, video, websites and apps) to turn digital ideas into business growth.",
