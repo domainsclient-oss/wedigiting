@@ -6,6 +6,7 @@ import { motion, useInView, useScroll, useTransform } from "motion/react";
 import type { Service } from "@/lib/services";
 import { useCalm } from "@/components/motion/use-calm";
 import { serviceWidgets } from "./service-widgets";
+import { electricalWidgets } from "@/components/sections/electrical/electrical-widgets";
 import { cn } from "@/lib/utils";
 
 const ease = [0.16, 1, 0.3, 1] as const;
@@ -20,7 +21,7 @@ export function ServiceStage({ service, flip }: { service: Pick<Service, "slug" 
   const calm = useCalm();
   const inView = useInView(ref, { amount: 0.35 });
   const run = inView && !calm;
-  const Widget = serviceWidgets[service.slug];
+  const Widget = serviceWidgets[service.slug] ?? electricalWidgets[service.slug];
 
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const y = useTransform(scrollYProgress, [0, 1], calm ? ["0%", "0%"] : ["-6%", "6%"]);

@@ -1,33 +1,82 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
+import { ArrowDownRight, ChevronDown, ChevronRight } from "lucide-react";
 import { Logo } from "./logo";
-import { mainNav, site, whatsappLink } from "@/lib/site";
+import { mainNav, servicesMenu, site, whatsappLink } from "@/lib/site";
+import { scrollToHash, splitHref } from "@/lib/smooth-hash";
 import { cn } from "@/lib/utils";
 import { Arrow, buttonClasses } from "@/components/ui/link-button";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
-function isActive(pathname: string, href: string) {
-  return href === "/" ? pathname === "/" : pathname.startsWith(href);
+function isActive(pathname: string, item: { href: string; menu?: boolean }) {
+  // Both service divisions light up "Services".
+  if (item.menu) return servicesMenu.some((g) => pathname.startsWith(g.href));
+  if (item.href === "/") return pathname === "/";
+  return pathname.startsWith(item.href);
 }
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const router = useRouter();
   const [atTop, setAtTop] = useState(true);
   const [open, setOpen] = useState(false);
   const [menuPath, setMenuPath] = useState(pathname);
   const [hovered, setHovered] = useState<number | null>(null);
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const [group, setGroup] = useState(0);
+  const pendingHash = useRef<string | null>(null);
   const { scrollY } = useScroll();
 
   // Close the menu whenever the route changes.
   if (menuPath !== pathname) {
     setMenuPath(pathname);
     setOpen(false);
+    setServicesOpen(false);
   }
+
+  // After moving to another page from the services dropdown, glide to the chosen section.
+  useEffect(() => {
+    const hash = pendingHash.current;
+    if (!hash) return;
+    pendingHash.current = null;
+    let frame = 0;
+    let tries = 0;
+    // Arriving on a new page: land on the section at once rather than gliding down from the top.
+    const seek = () => {
+      if (scrollToHash(hash, { instant: true }) || ++tries > 60) return;
+      frame = requestAnimationFrame(seek);
+    };
+    frame = requestAnimationFrame(seek);
+    return () => cancelAnimationFrame(frame);
+  }, [pathname]);
+
+  /** Section links in the dropdown: smooth-scroll in place, or navigate then scroll. */
+  const goToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    const { path, hash } = splitHref(href);
+    if (!hash) return;
+    e.preventDefault();
+    setServicesOpen(false);
+    setOpen(false);
+    if (path === pathname) {
+      scrollToHash(hash);
+    } else {
+      pendingHash.current = hash;
+      router.push(path);
+    }
+  };
+
+  useEffect(() => {
+    if (!servicesOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setServicesOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [servicesOpen]);
 
   // Always pinned; turns solid once the page leaves the top.
   useMotionValueEvent(scrollY, "change", (y) => {
@@ -48,7 +97,7 @@ export function SiteHeader() {
   const solid = !atTop && !open;
   // Every page now opens on a charcoal hero, so the bar starts in paper type.
   const darkTop = true;
-  const underlineAt = hovered ?? mainNav.findIndex((item) => isActive(pathname, item.href));
+  const underlineAt = hovered ?? mainNav.findIndex((item) => isActive(pathname, item));
 
   return (
     <>
@@ -66,20 +115,37 @@ export function SiteHeader() {
           <nav aria-label="Main" className="hidden lg:ml-auto lg:block" onPointerLeave={() => setHovered(null)}>
             <ul className="flex items-center gap-0.5 rounded-full border border-current/12 bg-current/[0.04] p-1 backdrop-blur-md">
               {mainNav.map((item, i) => {
-                const active = isActive(pathname, item.href);
+                const active = isActive(pathname, item);
+                const isServices = !!item.menu;
+                const openServices = () => {
+                  if (!servicesOpen) {
+                    const current = servicesMenu.findIndex((g) => pathname.startsWith(g.href));
+                    setGroup(current === -1 ? 0 : current);
+                  }
+                  setServicesOpen(true);
+                };
                 return (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      aria-current={active ? "page" : undefined}
-                      onPointerEnter={() => setHovered(i)}
-                      onFocus={() => setHovered(i)}
-                      onBlur={() => setHovered(null)}
-                      className={cn(
+                  <li
+                    key={item.href}
+                    className={cn(isServices && "relative")}
+                    onPointerEnter={isServices ? openServices : undefined}
+                    onPointerLeave={isServices ? () => setServicesOpen(false) : undefined}
+                    onFocus={isServices ? openServices : undefined}
+                    onBlur={
+                      isServices
+                        ? (e) => {
+                            if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setServicesOpen(false);
+                          }
+                        : undefined
+                    }
+                  >
+                    {(() => {
+                      const pillClass = cn(
                         "relative isolate flex h-9 items-center gap-2 rounded-full px-4 text-[0.9375rem] transition-opacity duration-300",
                         active || underlineAt === i ? "opacity-100" : "opacity-75",
-                      )}
-                    >
+                      );
+                      const pill = (
+                    <>
                       {underlineAt === i && (
                         <motion.span
                           layoutId="nav-highlight"
@@ -90,7 +156,121 @@ export function SiteHeader() {
                       )}
                       {active && <span aria-hidden className="size-1.5 rounded-full bg-ember" />}
                       {item.label}
-                    </Link>
+                      {isServices && (
+                        <ChevronDown
+                          aria-hidden
+                          className={cn(
+                            "-mr-1 size-3.5 transition-transform duration-300",
+                            servicesOpen && "rotate-180",
+                          )}
+                          strokeWidth={2}
+                        />
+                      )}
+                    </>
+                      );
+                      // "Services" only opens the dropdown; the divisions inside it carry the links.
+                      return isServices ? (
+                        <button
+                          type="button"
+                          aria-haspopup="true"
+                          aria-expanded={servicesOpen}
+                          onPointerEnter={() => setHovered(i)}
+                          onFocus={() => setHovered(i)}
+                          onBlur={() => setHovered(null)}
+                          onClick={openServices}
+                          className={cn(pillClass, "cursor-default")}
+                        >
+                          {pill}
+                        </button>
+                      ) : (
+                        <Link
+                          href={item.href}
+                          aria-current={active ? "page" : undefined}
+                          onPointerEnter={() => setHovered(i)}
+                          onFocus={() => setHovered(i)}
+                          onBlur={() => setHovered(null)}
+                          className={pillClass}
+                        >
+                          {pill}
+                        </Link>
+                      );
+                    })()}
+
+                    {isServices && (
+                      <AnimatePresence>
+                        {servicesOpen && (
+                          <motion.div
+                            initial={{ opacity: 0, y: 8 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            exit={{ opacity: 0, y: 8 }}
+                            transition={{ duration: 0.25, ease }}
+                            className="absolute top-full left-1/2 z-50 -translate-x-1/2 pt-3"
+                          >
+                            <div className="flex w-[34rem] border border-paper/12 bg-char/95 text-paper shadow-[0_1.5rem_4rem_rgb(0_0_0/0.45)] backdrop-blur-md">
+                              {/* Divisions */}
+                              <ul className="w-[13rem] shrink-0 border-r border-paper/10 p-2">
+                                {servicesMenu.map((g, gi) => (
+                                  <li key={g.href}>
+                                    <Link
+                                      href={g.href}
+                                      onPointerEnter={() => setGroup(gi)}
+                                      onFocus={() => setGroup(gi)}
+                                      onClick={() => setServicesOpen(false)}
+                                      className={cn(
+                                        "flex items-center justify-between gap-3 px-3 py-3 text-[0.9375rem] transition-colors duration-300",
+                                        group === gi ? "bg-paper/[0.06] text-paper" : "text-paper/70 hover:text-paper",
+                                      )}
+                                    >
+                                      <span className="flex items-center gap-2.5">
+                                        <span
+                                          aria-hidden
+                                          className={cn(
+                                            "size-1.5 rounded-full transition-colors duration-300",
+                                            group === gi ? "bg-ember" : "bg-paper/25",
+                                          )}
+                                        />
+                                        {g.label}
+                                      </span>
+                                      <ChevronRight
+                                        aria-hidden
+                                        className={cn("size-3.5 transition-colors", group === gi ? "text-ember" : "text-paper/40")}
+                                        strokeWidth={2}
+                                      />
+                                    </Link>
+                                  </li>
+                                ))}
+                              </ul>
+
+                              {/* The hovered division's services */}
+                              <ul key={group} className="flex-1 p-2">
+                                {servicesMenu[group].items.map((s, si) => (
+                                  <motion.li
+                                    key={s.href}
+                                    initial={{ opacity: 0, x: 6 }}
+                                    animate={{ opacity: 1, x: 0 }}
+                                    transition={{ duration: 0.3, ease, delay: si * 0.02 }}
+                                  >
+                                    <Link
+                                      href={s.href}
+                                      onClick={(e) => goToSection(e, s.href)}
+                                      className="group/s flex items-center gap-2 px-3 py-2 text-small text-paper/75 transition-colors duration-300 hover:bg-paper/[0.04] hover:text-paper"
+                                    >
+                                      <span className="flex-1 transition-transform duration-300 ease-[var(--ease)] group-hover/s:translate-x-1">
+                                        {s.label}
+                                      </span>
+                                      <ArrowDownRight
+                                        aria-hidden
+                                        className="size-3.5 shrink-0 text-ember opacity-0 transition-opacity duration-300 group-hover/s:opacity-100"
+                                      />
+                                    </Link>
+                                  </motion.li>
+                                ))}
+                              </ul>
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    )}
                   </li>
                 );
               })}
@@ -136,7 +316,7 @@ export function SiteHeader() {
             <nav aria-label="Mobile" className="container-site flex min-h-full flex-col justify-between pt-28 pb-10">
               <ul className="flex flex-col gap-1">
                 {mainNav.map((item, i) => {
-                  const active = isActive(pathname, item.href);
+                  const active = isActive(pathname, item);
                   return (
                     <li key={item.href} className="overflow-hidden">
                       <motion.div
@@ -144,17 +324,37 @@ export function SiteHeader() {
                         animate={{ y: "0%" }}
                         transition={{ delay: 0.15 + i * 0.05, duration: 0.7, ease }}
                       >
-                        <Link
-                          href={item.href}
-                          onClick={() => setOpen(false)}
-                          aria-current={active ? "page" : undefined}
-                          className={cn(
-                            "display block py-1 text-[clamp(2.75rem,13vw,5rem)]",
-                            active && "underline decoration-[0.06em] underline-offset-[0.12em]",
-                          )}
-                        >
-                          {item.label}
-                        </Link>
+                        {item.menu ? (
+                          // Heading only: the division links below it are the destinations.
+                          <p className="display block py-1 text-[clamp(2.75rem,13vw,5rem)]">{item.label}</p>
+                        ) : (
+                          <Link
+                            href={item.href}
+                            onClick={() => setOpen(false)}
+                            aria-current={active ? "page" : undefined}
+                            className={cn(
+                              "display block py-1 text-[clamp(2.75rem,13vw,5rem)]",
+                              active && "underline decoration-[0.06em] underline-offset-[0.12em]",
+                            )}
+                          >
+                            {item.label}
+                          </Link>
+                        )}
+                        {item.menu && (
+                          <div className="flex flex-wrap gap-x-6 gap-y-1 pb-2 text-lead">
+                            {servicesMenu.map((g) => (
+                              <Link
+                                key={g.href}
+                                href={g.href}
+                                onClick={() => setOpen(false)}
+                                aria-current={pathname === g.href ? "page" : undefined}
+                                className="link-line w-fit opacity-80"
+                              >
+                                {g.label}
+                              </Link>
+                            ))}
+                          </div>
+                        )}
                       </motion.div>
                     </li>
                   );

@@ -6,6 +6,7 @@ import { SocialIcon } from "./social-icon";
 import { LocalTime } from "./local-time";
 import { RisingWords } from "@/components/motion/rising-words";
 import { Magnetic } from "@/components/motion/magnetic";
+import { SectionLink } from "@/components/ui/section-link";
 import { site, whatsappLink, type NavItem } from "@/lib/site";
 import { serviceGroups } from "@/lib/service-groups";
 import { reveal } from "@/lib/reveal";
@@ -20,10 +21,15 @@ async function getYear() {
 
 const footerNav: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Services", href: "/services" },
   { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
+];
+
+/** The two service divisions, each with its own page. */
+const footerServices: NavItem[] = [
+  { label: "Digital Marketing", href: "/digital-marketing-services" },
+  { label: "Electrical", href: "/electrical-services" },
 ];
 
 const label = "text-[0.6875rem] font-medium tracking-[0.2em] text-paper/45 uppercase";
@@ -74,7 +80,7 @@ export async function SiteFooter() {
 
           <div className="lg:col-span-3 lg:justify-self-end" {...reveal(3)}>
             <Magnetic strength={0.3} className="w-fit">
-              <Link
+              <SectionLink
                 href="/#contact"
                 className="group relative isolate grid size-40 place-items-center overflow-hidden rounded-full bg-ember text-char transition-transform duration-700 ease-[var(--ease)] before:absolute before:inset-0 before:-z-10 before:scale-0 before:rounded-full before:bg-paper before:transition-transform before:duration-700 before:ease-[var(--ease)] hover:before:scale-100 focus-visible:before:scale-100 sm:size-48"
               >
@@ -87,7 +93,7 @@ export async function SiteFooter() {
                   <br />
                   project
                 </span>
-              </Link>
+              </SectionLink>
             </Magnetic>
           </div>
         </div>
@@ -104,6 +110,14 @@ export async function SiteFooter() {
                 {site.phone.display}
               </a>
             </div>
+            <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-body text-paper/60">
+              <span>{site.location}</span>
+              <span aria-hidden className="size-1 rounded-full bg-paper/30" />
+              <span>
+                <span className="sr-only">Local time </span>
+                <LocalTime />
+              </span>
+            </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href={whatsappLink("Hi Wedigiting, I'd like to discuss a project.")}
@@ -156,30 +170,30 @@ export async function SiteFooter() {
             <ul className="mt-6 grid gap-3">
               {serviceGroups.map((g) => (
                 <li key={g.id}>
-                  <Link href="/#services" className={slideLink}>
+                  <SectionLink href="/#services" className={slideLink}>
                     <span aria-hidden className={dash} />
                     {g.title}
-                  </Link>
+                  </SectionLink>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="col-span-2 lg:col-span-2" {...reveal(3)}>
-            <h3 className={label}>Office</h3>
-            <dl className="mt-6 grid gap-5 text-body">
-              <div>
-                <dt className="sr-only">Location</dt>
-                <dd className="text-paper/75">{site.location}</dd>
-              </div>
-              <div>
-                <dt className="text-small text-paper/40">Local time</dt>
-                <dd className="mt-1 text-paper/75">
-                  <LocalTime />
-                </dd>
-              </div>
-            </dl>
-          </div>
+          <nav aria-labelledby="footer-services" className="col-span-2 lg:col-span-2" {...reveal(3)}>
+            <h3 id="footer-services" className={label}>
+              Services
+            </h3>
+            <ul className="mt-6 grid gap-3">
+              {footerServices.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className={slideLink}>
+                    <span aria-hidden className={dash} />
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
 
         {/* ---------- Wordmark ---------- */}

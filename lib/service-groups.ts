@@ -27,9 +27,9 @@ export const serviceGroups: ServiceGroup[] = [
       height: 864,
     },
     links: [
-      { label: "Search Engine Optimization", note: "Higher search rankings", href: "/services#seo" },
-      { label: "Social Media Marketing", note: "Tailored to your audience", href: "/services#social-media-marketing" },
-      { label: "Content Marketing", note: "A bespoke strategy", href: "/services#content-marketing" },
+      { label: "Search Engine Optimization", note: "Higher search rankings", href: "/digital-marketing-services#seo" },
+      { label: "Social Media Marketing", note: "Tailored to your audience", href: "/digital-marketing-services#social-media-marketing" },
+      { label: "Content Marketing", note: "A bespoke strategy", href: "/digital-marketing-services#content-marketing" },
     ],
   },
   {
@@ -45,9 +45,9 @@ export const serviceGroups: ServiceGroup[] = [
       height: 1120,
     },
     links: [
-      { label: "Branding", note: "Your business identity", href: "/services#branding" },
-      { label: "Video Making", note: "Edit and motion", href: "/services#video-production" },
-      { label: "Graphics Designing", note: "Creative that stands out", href: "/services#graphic-design" },
+      { label: "Branding", note: "Your business identity", href: "/digital-marketing-services#branding" },
+      { label: "Video Making", note: "Edit and motion", href: "/digital-marketing-services#video-production" },
+      { label: "Graphics Designing", note: "Creative that stands out", href: "/digital-marketing-services#graphic-design" },
     ],
   },
   {
@@ -63,8 +63,8 @@ export const serviceGroups: ServiceGroup[] = [
       height: 1120,
     },
     links: [
-      { label: "Mobile App Development", note: "Built for handheld devices", href: "/services#mobile-app-development" },
-      { label: "Website Development", note: "Content you can manage", href: "/services#website-development" },
+      { label: "Mobile App Development", note: "Built for handheld devices", href: "/digital-marketing-services#mobile-app-development" },
+      { label: "Website Development", note: "Content you can manage", href: "/digital-marketing-services#website-development" },
     ],
   },
   {
@@ -80,7 +80,7 @@ export const serviceGroups: ServiceGroup[] = [
       height: 832,
     },
     links: [
-      { label: "Analysis & Reporting", note: "Key insights every month", href: "/services#analytics-reporting" },
+      { label: "Analysis & Reporting", note: "Key insights every month", href: "/digital-marketing-services#analytics-reporting" },
     ],
   },
 ];

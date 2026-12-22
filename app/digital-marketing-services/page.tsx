@@ -7,26 +7,27 @@ import { StudioDesk } from "@/components/sections/services/studio-desk";
 import { ServiceStage } from "@/components/sections/services/service-stage";
 import { Atmosphere, CapsHeading, Eyebrow } from "@/components/sections/shared/editorial";
 import { LinkButton } from "@/components/ui/link-button";
+import { SmoothHashLink } from "@/components/ui/smooth-hash-link";
 import { reveal } from "@/lib/reveal";
 import { sectionHeading } from "@/lib/type-scale";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Digital Marketing Services",
   description:
-    "SEO, social media marketing, content, branding, video production, graphic design, mobile apps, websites and analytics, all from one Wedigiting team.",
-  alternates: { canonical: "/services" },
-  openGraph: { url: "/services", title: "Services | Wedigiting" },
+    "Digital marketing services: SEO, social media marketing, content, branding, video production, graphic design, mobile apps, websites and analytics, all from one Wedigiting team.",
+  alternates: { canonical: "/digital-marketing-services" },
+  openGraph: { url: "/digital-marketing-services", title: "Digital Marketing Services | Wedigiting" },
 };
 
 export default function ServicesPage() {
   return (
     <>
       <PageHero
-        eyebrow="Services"
-        title={["Everything your brand", "needs to grow."]}
-        accent={["grow."]}
-        intro="Nine connected disciplines, one team. Pick a single service or bring us the whole challenge, and we'll shape the right mix around your goals."
+        eyebrow="Digital Marketing"
+        title={["Digital marketing", "that grows brands."]}
+        accent={["grows", "brands."]}
+        intro="Nine connected digital marketing services, one team. From SEO and social media to content, branding and analytics, pick a single service or bring us the whole challenge, and we'll shape the right mix around your goals."
         media={<StudioDesk />}
       />
 
@@ -46,7 +47,7 @@ export default function ServicesPage() {
           <ol className="grid border-b border-paper/10 sm:grid-cols-2 sm:gap-x-10 lg:col-span-8" {...reveal(1)}>
             {services.map((s) => (
               <li key={s.slug} className="border-t border-paper/10">
-                <a
+                <SmoothHashLink
                   href={`#${s.slug}`}
                   className="group flex items-center gap-4 py-4 text-lead text-paper/80 transition-colors duration-300 hover:text-paper"
                 >
@@ -60,7 +61,7 @@ export default function ServicesPage() {
                     aria-hidden
                     className="size-4 shrink-0 text-ember opacity-0 transition-[opacity,translate] duration-500 ease-[var(--ease)] group-hover:translate-x-0.5 group-hover:translate-y-0.5 group-hover:opacity-100"
                   />
-                </a>
+                </SmoothHashLink>
               </li>
             ))}
           </ol>

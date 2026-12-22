@@ -249,7 +249,7 @@ function Stage({ active, calm, running }: { active: number; calm: boolean; runni
               className="shrink-0"
             >
               <Link
-                href={`/services#${service.slug}`}
+                href={`/digital-marketing-services#${service.slug}`}
                 aria-label={`Explore ${service.title}`}
                 className="group/go relative grid size-16 place-items-center rounded-full bg-ember text-char transition-transform duration-500 ease-[var(--ease)] hover:scale-105"
               >
@@ -385,7 +385,7 @@ function Rail() {
               className="w-[82%] shrink-0 snap-start sm:w-[58%] md:w-[44%]"
             >
               <Link
-                href={`/services#${s.slug}`}
+                href={`/digital-marketing-services#${s.slug}`}
                 className="group/card flex h-full flex-col overflow-hidden rounded-[1.25rem] border border-paper/10 bg-char-2"
               >
                 <span className="relative block aspect-[4/3] overflow-hidden">
@@ -569,7 +569,7 @@ export function ServicesShowcase() {
           </p>
           <div className="flex flex-wrap items-center gap-5">
             <Link
-              href="/services"
+              href="/digital-marketing-services"
               className="group/all inline-flex items-center gap-2 text-body font-medium text-paper"
             >
               <span className="relative">

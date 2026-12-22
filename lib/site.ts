@@ -27,12 +27,47 @@ export const site = {
 
 export type NavItem = { label: string; href: string };
 
-export const mainNav: NavItem[] = [
+/**
+ * Header items. `menu` marks "Services": it opens the dropdown and links nowhere
+ * itself; its href is only a stable key.
+ */
+export const mainNav: (NavItem & { menu?: boolean })[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Services", href: "/services" },
+  { label: "Services", href: "#services-menu", menu: true },
   { label: "Our Work", href: "/work" },
   { label: "Contact", href: "/contact" },
+];
+
+/** Dropdown under "Services" in the header: one group per division. */
+export type NavGroup = { label: string; href: string; items: NavItem[] };
+
+export const servicesMenu: NavGroup[] = [
+  {
+    label: "Digital Marketing",
+    href: "/digital-marketing-services",
+    items: [
+      { label: "Search Engine Optimization", href: "/digital-marketing-services#seo" },
+      { label: "Social Media Marketing", href: "/digital-marketing-services#social-media-marketing" },
+      { label: "Content Marketing", href: "/digital-marketing-services#content-marketing" },
+      { label: "Branding", href: "/digital-marketing-services#branding" },
+      { label: "Video Making", href: "/digital-marketing-services#video-production" },
+      { label: "Graphics Designing", href: "/digital-marketing-services#graphic-design" },
+      { label: "Mobile App Development", href: "/digital-marketing-services#mobile-app-development" },
+      { label: "Website Development", href: "/digital-marketing-services#website-development" },
+      { label: "Analysis & Reporting", href: "/digital-marketing-services#analytics-reporting" },
+    ],
+  },
+  {
+    label: "Electrical",
+    href: "/electrical-services",
+    items: [
+      { label: "Electrical Contracting Works", href: "/electrical-services#electrical-contracting" },
+      { label: "Plumbing Contracting Works", href: "/electrical-services#plumbing-contracting" },
+      { label: "CCTV Surveillance Systems", href: "/electrical-services#cctv-surveillance" },
+      { label: "Networking & IT Infrastructure", href: "/electrical-services#networking-it-infrastructure" },
+    ],
+  },
 ];
 
 export function whatsappLink(message?: string) {

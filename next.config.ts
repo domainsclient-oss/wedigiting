@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
     qualities: [75, 82, 84, 85],
   },
   partialPrefetching: true,
+  async redirects() {
+    return [{ source: "/services", destination: "/digital-marketing-services", permanent: true }];
+  },
   turbopack: {
     rules: {
       "*.css": {

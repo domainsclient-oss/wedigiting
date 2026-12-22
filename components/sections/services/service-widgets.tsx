@@ -12,7 +12,7 @@ const ease = [0.16, 1, 0.3, 1] as const;
 ------------------------------------------------------------------- */
 
 /** Steps through 0..count-1 every `ms` while `run` is true; holds at `rest` otherwise. */
-function usePhase(count: number, ms: number, run: boolean, rest = count - 1) {
+export function usePhase(count: number, ms: number, run: boolean, rest = count - 1) {
   const [i, setI] = useState(0);
   useEffect(() => {
     if (!run) return;
@@ -23,7 +23,7 @@ function usePhase(count: number, ms: number, run: boolean, rest = count - 1) {
 }
 
 /** A glass panel in the site's language: square corners, hairline ring, blur. */
-function Panel({ label, children, className }: { label: string; children: React.ReactNode; className?: string }) {
+export function Panel({ label, children, className }: { label: string; children: React.ReactNode; className?: string }) {
   return (
     <div
       className={cn(
