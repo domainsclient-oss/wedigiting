@@ -64,9 +64,6 @@ export default async function Image() {
             height={Math.round((292 - 138) * wordScale)}
           />
         </div>
-        <div style={{ display: "flex", marginTop: 30, fontSize: 22, letterSpacing: 4, textTransform: "uppercase", opacity: 0.65 }}>
-          Digital marketing &amp; creative agency
-        </div>
       </div>
     ),
     size,
