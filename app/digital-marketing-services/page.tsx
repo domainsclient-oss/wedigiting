@@ -37,7 +37,7 @@ export default function ServicesPage() {
         <Atmosphere glow="left" />
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
-            <Eyebrow>{services.length} disciplines</Eyebrow>
+            <Eyebrow>{services.length} services</Eyebrow>
             <CapsHeading
               id="index-title"
               lines={["Jump to", "a service."]}

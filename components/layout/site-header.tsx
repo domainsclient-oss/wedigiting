@@ -6,7 +6,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
 import { ArrowDownRight, ChevronDown, ChevronRight } from "lucide-react";
 import { Logo } from "./logo";
-import { mainNav, servicesMenu, site, whatsappLink } from "@/lib/site";
+import { mainNav, servicesMenu, site, whatsappLink, type NavItem } from "@/lib/site";
 import { scrollToHash, splitHref } from "@/lib/smooth-hash";
 import { cn } from "@/lib/utils";
 import { Arrow, buttonClasses } from "@/components/ui/link-button";
@@ -15,7 +15,10 @@ const ease = [0.16, 1, 0.3, 1] as const;
 
 function isActive(pathname: string, item: { href: string; menu?: boolean }) {
   // Both service divisions light up "Services".
-  if (item.menu) return servicesMenu.some((g) => pathname.startsWith(g.href));
+  if (item.menu)
+    return servicesMenu.some(
+      (g) => pathname.startsWith(g.href) || g.items.some((s) => pathname === splitHref(s.href).path),
+    );
   if (item.href === "/") return pathname === "/";
   return pathname.startsWith(item.href);
 }
@@ -28,8 +31,8 @@ export function SiteHeader() {
   const [menuPath, setMenuPath] = useState(pathname);
   const [hovered, setHovered] = useState<number | null>(null);
   const [servicesOpen, setServicesOpen] = useState(false);
-  // The division whose services fly out to the right of the dropdown.
-  const [flyout, setFlyout] = useState<number | null>(null);
+  // The row (keyed by its href) whose sub-items fly out to the right of the dropdown.
+  const [flyout, setFlyout] = useState<string | null>(null);
   const pendingHash = useRef<string | null>(null);
   const { scrollY } = useScroll();
 
@@ -94,6 +97,71 @@ export function SiteHeader() {
       window.removeEventListener("keydown", onKey);
     };
   }, [open]);
+
+  /** A dropdown row that flies its sub-items out to the right on hover or focus. */
+  const flyoutRow = (key: string, row: NavItem, items: NavItem[]) => (
+    <li key={key} className="relative">
+      <Link
+        href={row.href}
+        onPointerEnter={() => setFlyout(key)}
+        onFocus={() => setFlyout(key)}
+        onClick={() => setServicesOpen(false)}
+        aria-expanded={flyout === key}
+        className={cn(
+          "flex items-center justify-between gap-3 px-3 py-3 text-[0.9375rem] whitespace-nowrap transition-colors duration-300",
+          flyout === key ? "bg-paper/[0.06] text-paper" : "text-paper/70 hover:text-paper",
+        )}
+      >
+        <span className="flex items-center gap-2.5">
+          <span
+            aria-hidden
+            className={cn(
+              "size-1.5 rounded-full transition-colors duration-300",
+              flyout === key ? "bg-ember" : "bg-paper/25",
+            )}
+          />
+          {row.label}
+        </span>
+        <ChevronRight
+          aria-hidden
+          className={cn("size-3.5 transition-colors", flyout === key ? "text-ember" : "text-paper/40")}
+          strokeWidth={2}
+        />
+      </Link>
+
+      <AnimatePresence>
+        {flyout === key && (
+          <motion.ul
+            initial={{ opacity: 0, x: -6 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: -6 }}
+            transition={{ duration: 0.25, ease }}
+            // Flush against the panel's right edge, so the pointer never crosses a gap.
+            className="absolute top-0 left-full -mt-[calc(0.5rem+1px)] ml-[calc(0.5rem+1px)] w-[18rem] border border-paper/12 bg-char/95 p-2 shadow-[0_1.5rem_4rem_rgb(0_0_0/0.45)] backdrop-blur-md"
+          >
+            {items.map((s) => (
+              <li key={s.href}>
+                <Link
+                  href={s.href}
+                  onFocus={() => setFlyout(key)}
+                  onClick={(e) => goToSection(e, s.href)}
+                  className="group/s flex items-center gap-2 px-3 py-2 text-small text-paper/75 transition-colors duration-300 hover:bg-paper/[0.04] hover:text-paper"
+                >
+                  <span className="flex-1 transition-transform duration-300 ease-[var(--ease)] group-hover/s:translate-x-1">
+                    {s.label}
+                  </span>
+                  <ArrowDownRight
+                    aria-hidden
+                    className="size-3.5 shrink-0 text-ember opacity-0 transition-opacity duration-300 group-hover/s:opacity-100"
+                  />
+                </Link>
+              </li>
+            ))}
+          </motion.ul>
+        )}
+      </AnimatePresence>
+    </li>
+  );
 
   const solid = !atTop && !open;
   // Every page now opens on a charcoal hero, so the bar starts in paper type.
@@ -205,10 +273,13 @@ export function SiteHeader() {
                             className="absolute top-full left-1/2 z-50 -translate-x-[14rem] pt-3"
                           >
                             <ul className="w-max min-w-[17rem] border border-paper/12 bg-char/95 p-2 text-paper shadow-[0_1.5rem_4rem_rgb(0_0_0/0.45)] backdrop-blur-md">
-                              {servicesMenu.map((g, gi) =>
+                              {servicesMenu.map((g) =>
                                 g.flat ? (
                                   // No heading: this division's services are rows of the list itself.
-                                  g.items.map((s) => (
+                                  g.items.map((s) =>
+                                    s.items?.length ? (
+                                      flyoutRow(s.href, s, s.items)
+                                    ) : (
                                     <li key={s.href}>
                                       <Link
                                         href={s.href}
@@ -224,70 +295,11 @@ export function SiteHeader() {
                                         {s.label}
                                       </Link>
                                     </li>
-                                  ))
+                                    ),
+                                  )
                                 ) : (
-                                  <li key={g.href} className="relative">
-                                    {/* Division: hover to fly its services out to the right */}
-                                    <Link
-                                      href={g.href}
-                                      onPointerEnter={() => setFlyout(gi)}
-                                      onFocus={() => setFlyout(gi)}
-                                      onClick={() => setServicesOpen(false)}
-                                      aria-expanded={flyout === gi}
-                                      className={cn(
-                                        "flex items-center justify-between gap-3 px-3 py-3 text-[0.9375rem] transition-colors duration-300",
-                                        flyout === gi ? "bg-paper/[0.06] text-paper" : "text-paper/70 hover:text-paper",
-                                      )}
-                                    >
-                                      <span className="flex items-center gap-2.5">
-                                        <span
-                                          aria-hidden
-                                          className={cn(
-                                            "size-1.5 rounded-full transition-colors duration-300",
-                                            flyout === gi ? "bg-ember" : "bg-paper/25",
-                                          )}
-                                        />
-                                        {g.label}
-                                      </span>
-                                      <ChevronRight
-                                        aria-hidden
-                                        className={cn("size-3.5 transition-colors", flyout === gi ? "text-ember" : "text-paper/40")}
-                                        strokeWidth={2}
-                                      />
-                                    </Link>
-
-                                    <AnimatePresence>
-                                      {flyout === gi && (
-                                        <motion.ul
-                                          initial={{ opacity: 0, x: -6 }}
-                                          animate={{ opacity: 1, x: 0 }}
-                                          exit={{ opacity: 0, x: -6 }}
-                                          transition={{ duration: 0.25, ease }}
-                                          // Flush against the panel's right edge, so the pointer never crosses a gap.
-                                          className="absolute top-0 left-full -mt-[calc(0.5rem+1px)] ml-[calc(0.5rem+1px)] w-[18rem] border border-paper/12 bg-char/95 p-2 shadow-[0_1.5rem_4rem_rgb(0_0_0/0.45)] backdrop-blur-md"
-                                        >
-                                          {g.items.map((s) => (
-                                            <li key={s.href}>
-                                              <Link
-                                                href={s.href}
-                                                onFocus={() => setFlyout(gi)}
-                                                onClick={(e) => goToSection(e, s.href)}
-                                                className="group/s flex items-center gap-2 px-3 py-2 text-small text-paper/75 transition-colors duration-300 hover:bg-paper/[0.04] hover:text-paper"
-                                              >
-                                                <span className="flex-1 transition-transform duration-300 ease-[var(--ease)] group-hover/s:translate-x-1">
-                                                  {s.label}
-                                                </span>
-                                                <ArrowDownRight
-                                                  aria-hidden
-                                                  className="size-3.5 shrink-0 text-ember opacity-0 transition-opacity duration-300 group-hover/s:opacity-100"
-                                                />
-                                              </Link>
-                                            </li>
-                                          ))}
-                                        </motion.ul>
-                                      )}
-                                    </AnimatePresence>
-                                  </li>
+                                  // Division: hover to fly its services out to the right.
+                                  flyoutRow(g.href, g, g.items)
                                 ),
                               )}
                             </ul>

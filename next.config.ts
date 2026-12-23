@@ -12,7 +12,12 @@ const nextConfig: NextConfig = {
   },
   partialPrefetching: true,
   async redirects() {
-    return [{ source: "/services", destination: "/digital-marketing-services", permanent: true }];
+    return [
+      { source: "/services", destination: "/digital-marketing-services", permanent: true },
+      // The electrical overview was split into one page per service.
+      { source: "/electrical-services", destination: "/electrical-contracting", permanent: true },
+      { source: "/electrical-services/:slug", destination: "/:slug", permanent: true },
+    ];
   },
   turbopack: {
     rules: {

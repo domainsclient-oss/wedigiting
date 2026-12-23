@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { electricalServiceHref, electricalServices } from "./electrical-services";
 
 /**
  * The address this deployment is actually served from. Share previews (og:image,
@@ -66,7 +67,8 @@ export const baseOpenGraph: NonNullable<Metadata["openGraph"]> = {
   ],
 };
 
-export type NavItem = { label: string; href: string };
+/** `items`, when present, fly out to the right of the row on hover. */
+export type NavItem = { label: string; href: string; items?: NavItem[] };
 
 /**
  * Header items. `menu` marks "Services": it opens the dropdown and links nowhere
@@ -104,14 +106,18 @@ export const servicesMenu: NavGroup[] = [
   },
   {
     label: "Electrical",
-    href: "/electrical-services",
+    // Only a key: the division has no page of its own, each service below does.
+    href: "#electrical",
     flat: true,
-    items: [
-      { label: "Electrical Contracting Works", href: "/electrical-services#electrical-contracting" },
-      { label: "Plumbing Contracting Works", href: "/electrical-services#plumbing-contracting" },
-      { label: "CCTV Surveillance Systems", href: "/electrical-services#cctv-surveillance" },
-      { label: "Networking & IT Infrastructure", href: "/electrical-services#networking-it-infrastructure" },
-    ],
+    // Each service links to its page and flies out that page's sections.
+    items: electricalServices.map((s) => {
+      const href = electricalServiceHref(s);
+      return {
+        label: s.title,
+        href,
+        items: s.segments.map((seg) => ({ label: seg.title, href: `${href}#${seg.slug}` })),
+      };
+    }),
   },
 ];
 

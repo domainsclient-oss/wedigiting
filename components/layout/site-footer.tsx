@@ -12,6 +12,7 @@ import { serviceGroups } from "@/lib/service-groups";
 import { reveal } from "@/lib/reveal";
 import { cn } from "@/lib/utils";
 import { sectionHeading } from "@/lib/type-scale";
+import { electricalServiceHref, electricalServices } from "@/lib/electrical-services";
 
 async function getYear() {
   "use cache";
@@ -26,10 +27,10 @@ const footerNav: NavItem[] = [
   { label: "Contact", href: "/contact" },
 ];
 
-/** The two service divisions, each with its own page. */
+/** Digital marketing, then each electrical service on its own page. */
 const footerServices: NavItem[] = [
   { label: "Digital Marketing", href: "/digital-marketing-services" },
-  { label: "Electrical", href: "/electrical-services" },
+  ...electricalServices.map((s) => ({ label: s.title, href: electricalServiceHref(s) })),
 ];
 
 const label = "text-[0.6875rem] font-medium tracking-[0.2em] text-paper/45 uppercase";
