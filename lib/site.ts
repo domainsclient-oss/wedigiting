@@ -80,8 +80,11 @@ export const mainNav: (NavItem & { menu?: boolean })[] = [
   { label: "Contact", href: "/contact" },
 ];
 
-/** Dropdown under "Services" in the header: one group per division. */
-export type NavGroup = { label: string; href: string; items: NavItem[] };
+/**
+ * Dropdown under "Services" in the header: one group per division. A `flat` group
+ * has no heading of its own: its items sit directly in the dropdown list.
+ */
+export type NavGroup = { label: string; href: string; items: NavItem[]; flat?: boolean };
 
 export const servicesMenu: NavGroup[] = [
   {
@@ -102,6 +105,7 @@ export const servicesMenu: NavGroup[] = [
   {
     label: "Electrical",
     href: "/electrical-services",
+    flat: true,
     items: [
       { label: "Electrical Contracting Works", href: "/electrical-services#electrical-contracting" },
       { label: "Plumbing Contracting Works", href: "/electrical-services#plumbing-contracting" },
