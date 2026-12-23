@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
-import { ArrowDownRight, ChevronDown, ChevronRight } from "lucide-react";
+import { ArrowDownRight, ChevronDown } from "lucide-react";
 import { Logo } from "./logo";
 import { mainNav, servicesMenu, site, whatsappLink } from "@/lib/site";
 import { scrollToHash, splitHref } from "@/lib/smooth-hash";
@@ -28,7 +28,12 @@ export function SiteHeader() {
   const [menuPath, setMenuPath] = useState(pathname);
   const [hovered, setHovered] = useState<number | null>(null);
   const [servicesOpen, setServicesOpen] = useState(false);
-  const [group, setGroup] = useState(0);
+  // Divisions whose services are opened in the dropdown.
+  const [openGroups, setOpenGroups] = useState<number[]>([0]);
+  // Opening a division closes only the ones below it, so nothing above the pointer
+  // collapses and slides the row out from under it (which would close the dropdown).
+  const expandGroup = (gi: number) =>
+    setOpenGroups((prev) => [...prev.filter((g) => g < gi), gi]);
   const pendingHash = useRef<string | null>(null);
   const { scrollY } = useScroll();
 
@@ -120,7 +125,7 @@ export function SiteHeader() {
                 const openServices = () => {
                   if (!servicesOpen) {
                     const current = servicesMenu.findIndex((g) => pathname.startsWith(g.href));
-                    setGroup(current === -1 ? 0 : current);
+                    setOpenGroups([current === -1 ? 0 : current]);
                   }
                   setServicesOpen(true);
                 };
@@ -206,19 +211,20 @@ export function SiteHeader() {
                             transition={{ duration: 0.25, ease }}
                             className="absolute top-full left-1/2 z-50 -translate-x-1/2 pt-3"
                           >
-                            <div className="flex w-[34rem] border border-paper/12 bg-char/95 text-paper shadow-[0_1.5rem_4rem_rgb(0_0_0/0.45)] backdrop-blur-md">
-                              {/* Divisions */}
-                              <ul className="w-[13rem] shrink-0 border-r border-paper/10 p-2">
-                                {servicesMenu.map((g, gi) => (
-                                  <li key={g.href}>
+                            <ul className="w-[22rem] border border-paper/12 bg-char/95 p-2 text-paper shadow-[0_1.5rem_4rem_rgb(0_0_0/0.45)] backdrop-blur-md">
+                              {servicesMenu.map((g, gi) => {
+                                const expanded = openGroups.includes(gi);
+                                return (
+                                  <li key={g.href} className={cn(gi > 0 && "border-t border-paper/10")}>
+                                    {/* Division */}
                                     <Link
                                       href={g.href}
-                                      onPointerEnter={() => setGroup(gi)}
-                                      onFocus={() => setGroup(gi)}
+                                      onPointerEnter={() => expandGroup(gi)}
+                                      onFocus={() => expandGroup(gi)}
                                       onClick={() => setServicesOpen(false)}
                                       className={cn(
                                         "flex items-center justify-between gap-3 px-3 py-3 text-[0.9375rem] transition-colors duration-300",
-                                        group === gi ? "bg-paper/[0.06] text-paper" : "text-paper/70 hover:text-paper",
+                                        expanded ? "bg-paper/[0.06] text-paper" : "text-paper/70 hover:text-paper",
                                       )}
                                     >
                                       <span className="flex items-center gap-2.5">
@@ -226,47 +232,58 @@ export function SiteHeader() {
                                           aria-hidden
                                           className={cn(
                                             "size-1.5 rounded-full transition-colors duration-300",
-                                            group === gi ? "bg-ember" : "bg-paper/25",
+                                            expanded ? "bg-ember" : "bg-paper/25",
                                           )}
                                         />
                                         {g.label}
                                       </span>
-                                      <ChevronRight
+                                      <ChevronDown
                                         aria-hidden
-                                        className={cn("size-3.5 transition-colors", group === gi ? "text-ember" : "text-paper/40")}
+                                        className={cn(
+                                          "size-3.5 transition-[rotate,color] duration-300",
+                                          expanded ? "rotate-180 text-ember" : "text-paper/40",
+                                        )}
                                         strokeWidth={2}
                                       />
                                     </Link>
-                                  </li>
-                                ))}
-                              </ul>
 
-                              {/* The hovered division's services */}
-                              <ul key={group} className="flex-1 p-2">
-                                {servicesMenu[group].items.map((s, si) => (
-                                  <motion.li
-                                    key={s.href}
-                                    initial={{ opacity: 0, x: 6 }}
-                                    animate={{ opacity: 1, x: 0 }}
-                                    transition={{ duration: 0.3, ease, delay: si * 0.02 }}
-                                  >
-                                    <Link
-                                      href={s.href}
-                                      onClick={(e) => goToSection(e, s.href)}
-                                      className="group/s flex items-center gap-2 px-3 py-2 text-small text-paper/75 transition-colors duration-300 hover:bg-paper/[0.04] hover:text-paper"
-                                    >
-                                      <span className="flex-1 transition-transform duration-300 ease-[var(--ease)] group-hover/s:translate-x-1">
-                                        {s.label}
-                                      </span>
-                                      <ArrowDownRight
-                                        aria-hidden
-                                        className="size-3.5 shrink-0 text-ember opacity-0 transition-opacity duration-300 group-hover/s:opacity-100"
-                                      />
-                                    </Link>
-                                  </motion.li>
-                                ))}
-                              </ul>
-                            </div>
+                                    {/* Its services, opened underneath */}
+                                    <AnimatePresence initial={false}>
+                                      {expanded && (
+                                        <motion.div
+                                          initial={{ height: 0, opacity: 0 }}
+                                          animate={{ height: "auto", opacity: 1 }}
+                                          exit={{ height: 0, opacity: 0 }}
+                                          transition={{ duration: 0.3, ease }}
+                                          className="overflow-hidden"
+                                        >
+                                          <ul className="py-1 pl-5">
+                                            {g.items.map((s) => (
+                                              <li key={s.href}>
+                                                <Link
+                                                  href={s.href}
+                                                  onClick={(e) => goToSection(e, s.href)}
+                                                  onFocus={() => expandGroup(gi)}
+                                                  className="group/s flex items-center gap-2 px-3 py-2 text-small text-paper/75 transition-colors duration-300 hover:bg-paper/[0.04] hover:text-paper"
+                                                >
+                                                  <span className="flex-1 transition-transform duration-300 ease-[var(--ease)] group-hover/s:translate-x-1">
+                                                    {s.label}
+                                                  </span>
+                                                  <ArrowDownRight
+                                                    aria-hidden
+                                                    className="size-3.5 shrink-0 text-ember opacity-0 transition-opacity duration-300 group-hover/s:opacity-100"
+                                                  />
+                                                </Link>
+                                              </li>
+                                            ))}
+                                          </ul>
+                                        </motion.div>
+                                      )}
+                                    </AnimatePresence>
+                                  </li>
+                                );
+                              })}
+                            </ul>
                           </motion.div>
                         )}
                       </AnimatePresence>
